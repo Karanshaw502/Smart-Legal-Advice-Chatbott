@@ -1,0 +1,2504 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-11-09",
+  "description": "Curated Indian legal information for the Smart Legal Advice Chatbot. General information only, not legal advice.",
+  "records": [
+    {
+      "id": "const-1",
+      "question": "What are my fundamental rights under the Constitution of India?",
+      "answer": "Part III of the Constitution (Articles 12 to 35) guarantees six broad groups of fundamental rights: equality (Articles 14-18), freedom (Articles 19-22), protection against exploitation (Articles 23-24), freedom of religion (Articles 25-28), cultural and educational rights (Articles 29-30), and constitutional remedies (Article 32). These rights apply against the State and, in some cases, against private persons. They can be enforced in the Supreme Court under Article 32 and in a High Court under Article 226.",
+      "category": "Constitution & Fundamental Rights",
+      "keywords": [
+        "fundamental rights",
+        "part iii",
+        "constitution",
+        "article 32",
+        "article 226",
+        "equality",
+        "freedom",
+        "constitutional remedies"
+      ],
+      "act_name": "Constitution of India, 1950",
+      "source_url": "https://legislative.gov.in/constitution-of-india/",
+      "section": "Part III, Articles 12-35"
+    },
+    {
+      "id": "const-2",
+      "question": "What does Article 14 of the Constitution guarantee?",
+      "answer": "Article 14 guarantees equality before the law and the equal protection of the laws to every person in India, including non-citizens. It permits reasonable classification if the classification has a rational connection to a lawful objective, but it prohibits arbitrary or discriminatory State action. A law or official action that treats equals unequally without a rational basis can be challenged under Article 14.",
+      "category": "Constitution & Fundamental Rights",
+      "keywords": [
+        "article 14",
+        "equality before law",
+        "equal protection",
+        "discrimination",
+        "reasonable classification"
+      ],
+      "act_name": "Constitution of India, 1950",
+      "source_url": "https://legislative.gov.in/constitution-of-india/",
+      "section": "Article 14"
+    },
+    {
+      "id": "const-3",
+      "question": "Does Article 19 give me absolute freedom of speech?",
+      "answer": "Article 19(1)(a) guarantees freedom of speech and expression, but it is not absolute. Article 19(2) allows the State to impose reasonable restrictions in the interests of sovereignty and integrity of India, the security of the State, friendly relations with foreign States, public order, decency or morality, contempt of court, defamation, or incitement to an offence. A restriction must be backed by law and must be proportionate.",
+      "category": "Constitution & Fundamental Rights",
+      "keywords": [
+        "article 19",
+        "freedom of speech",
+        "expression",
+        "reasonable restrictions",
+        "article 19(2)",
+        "defamation"
+      ],
+      "act_name": "Constitution of India, 1950",
+      "source_url": "https://legislative.gov.in/constitution-of-india/",
+      "section": "Article 19"
+    },
+    {
+      "id": "const-4",
+      "question": "What is protected by Article 21 of the Constitution?",
+      "answer": "Article 21 protects the right to life and personal liberty. No person can be deprived of life or personal liberty except according to procedure established by law. The Supreme Court has read this right broadly to include dignity, privacy, personal autonomy, livelihood, a clean environment, health and a fair procedure. Any deprivation must be backed by a valid law and a fair, just and reasonable procedure.",
+      "category": "Constitution & Fundamental Rights",
+      "keywords": [
+        "article 21",
+        "right to life",
+        "personal liberty",
+        "privacy",
+        "dignity",
+        "due process"
+      ],
+      "act_name": "Constitution of India, 1950",
+      "source_url": "https://legislative.gov.in/constitution-of-india/",
+      "section": "Article 21"
+    },
+    {
+      "id": "const-5",
+      "question": "Is free education a fundamental right in India?",
+      "answer": "Article 21A, inserted by the Constitution (Eighty-sixth Amendment) Act, 2002, makes free and compulsory education a fundamental right for children aged six to fourteen years. It is implemented mainly through the Right of Children to Free and Compulsory Education Act, 2009. The RTE Act requires neighbourhood schools, prohibits screening procedures and capitation fees, and bars expulsion up to elementary level.",
+      "category": "Constitution & Fundamental Rights",
+      "keywords": [
+        "article 21a",
+        "right to education",
+        "free education",
+        "rte act",
+        "school",
+        "children"
+      ],
+      "act_name": "Constitution of India, 1950",
+      "source_url": "https://legislative.gov.in/constitution-of-india/",
+      "section": "Article 21A"
+    },
+    {
+      "id": "const-6",
+      "question": "What protections does Article 22 give to a person who is arrested?",
+      "answer": "Article 22 requires that an arrested person be informed of the grounds of arrest and be allowed to consult and be defended by a lawyer of their choice. The person must be produced before the nearest Magistrate within 24 hours of arrest, excluding the time needed for the journey. Further detention requires the Magistrate's authority. Separate safeguards apply to preventive detention under Article 22(4) to (7).",
+      "category": "Constitution & Fundamental Rights",
+      "keywords": [
+        "article 22",
+        "arrest",
+        "grounds of arrest",
+        "lawyer",
+        "magistrate",
+        "24 hours",
+        "preventive detention"
+      ],
+      "act_name": "Constitution of India, 1950",
+      "source_url": "https://legislative.gov.in/constitution-of-india/",
+      "section": "Article 22"
+    },
+    {
+      "id": "const-7",
+      "question": "What writs can I file under Article 32?",
+      "answer": "Article 32 lets a person move the Supreme Court directly for enforcement of fundamental rights. The Court can issue five writs: habeas corpus (produce a detained person), mandamus (command a public authority to perform its duty), prohibition (stop a lower court or tribunal from exceeding jurisdiction), certiorari (quash an order of a lower court or tribunal), and quo warranto (question a person's authority to hold a public office). High Courts have similar power under Article 226, which is wider in some respects.",
+      "category": "Constitution & Fundamental Rights",
+      "keywords": [
+        "article 32",
+        "writ",
+        "habeas corpus",
+        "mandamus",
+        "prohibition",
+        "certiorari",
+        "quo warranto",
+        "article 226"
+      ],
+      "act_name": "Constitution of India, 1950",
+      "source_url": "https://legislative.gov.in/constitution-of-india/",
+      "section": "Articles 32 and 226"
+    },
+    {
+      "id": "const-8",
+      "question": "What does Article 15 prohibit?",
+      "answer": "Article 15 prohibits discrimination by the State on the grounds of religion, race, caste, sex or place of birth. It also bars denial of access to shops, public restaurants, hotels, places of public entertainment, wells, tanks, bathing ghats, roads and other public places on those grounds. Article 15 allows special provisions for women and children, socially and educationally backward classes, Scheduled Castes and Scheduled Tribes, and economically weaker sections.",
+      "category": "Constitution & Fundamental Rights",
+      "keywords": [
+        "article 15",
+        "discrimination",
+        "religion",
+        "race",
+        "caste",
+        "sex",
+        "place of birth",
+        "reservation"
+      ],
+      "act_name": "Constitution of India, 1950",
+      "source_url": "https://legislative.gov.in/constitution-of-india/",
+      "section": "Article 15"
+    },
+    {
+      "id": "const-9",
+      "question": "What is the right to equality of opportunity in public employment?",
+      "answer": "Article 16 guarantees equality of opportunity for all citizens in matters of public employment. It prohibits discrimination on grounds of religion, race, caste, sex, descent, place of birth or residence. Article 16(4) permits reservation of appointments for backward classes not adequately represented in State services, and later amendments allow reservation in promotion and for economically weaker sections, subject to constitutional limits.",
+      "category": "Constitution & Fundamental Rights",
+      "keywords": [
+        "article 16",
+        "public employment",
+        "government job",
+        "equal opportunity",
+        "reservation",
+        "backward classes"
+      ],
+      "act_name": "Constitution of India, 1950",
+      "source_url": "https://legislative.gov.in/constitution-of-india/",
+      "section": "Article 16"
+    },
+    {
+      "id": "const-10",
+      "question": "Is untouchability abolished in India?",
+      "answer": "Yes. Article 17 abolishes untouchability and forbids its practice in any form. The protection is enforced through laws such as the Protection of Civil Rights Act, 1955 and the Scheduled Castes and the Scheduled Tribes (Prevention of Atrocities) Act, 1989. Practising untouchability or committing caste-based atrocities can lead to criminal prosecution and other legal consequences.",
+      "category": "Constitution & Fundamental Rights",
+      "keywords": [
+        "article 17",
+        "untouchability",
+        "caste discrimination",
+        "atrocities",
+        "civil rights",
+        "scheduled castes"
+      ],
+      "act_name": "Constitution of India, 1950",
+      "source_url": "https://legislative.gov.in/constitution-of-india/",
+      "section": "Article 17"
+    },
+    {
+      "id": "const-11",
+      "question": "What do Articles 23 and 24 say about exploitation?",
+      "answer": "Article 23 prohibits traffic in human beings, begar and other similar forms of forced labour, and allows the State to make laws to enforce this prohibition. Article 24 prohibits employment of children below fourteen years in any factory, mine or other hazardous employment. These rights are enforced through laws such as the Bonded Labour System (Abolition) Act, 1976 and the child labour laws.",
+      "category": "Constitution & Fundamental Rights",
+      "keywords": [
+        "article 23",
+        "article 24",
+        "forced labour",
+        "bonded labour",
+        "trafficking",
+        "child labour",
+        "exploitation"
+      ],
+      "act_name": "Constitution of India, 1950",
+      "source_url": "https://legislative.gov.in/constitution-of-india/",
+      "section": "Articles 23 and 24"
+    },
+    {
+      "id": "const-12",
+      "question": "Is the right to information a fundamental right?",
+      "answer": "The Supreme Court has recognised the right to information as part of the freedom of speech and expression under Article 19(1)(a), because informed citizens can meaningfully participate in democracy. The Right to Information Act, 2005 gives a statutory procedure to request information from public authorities. Constitutional courts have also treated access to official information as connected to Article 21 in some cases.",
+      "category": "Constitution & Fundamental Rights",
+      "keywords": [
+        "right to information",
+        "article 19",
+        "freedom of speech",
+        "rti",
+        "transparency",
+        "public authority"
+      ],
+      "act_name": "Constitution of India, 1950",
+      "source_url": "https://legislative.gov.in/constitution-of-india/",
+      "section": "Article 19(1)(a)"
+    },
+    {
+      "id": "const-13",
+      "question": "Does the Constitution protect freedom of religion?",
+      "answer": "Article 25 gives all persons the freedom of conscience and the right to freely profess, practise and propagate religion, subject to public order, morality, health and other fundamental rights. Articles 26 to 28 protect the rights of religious denominations to manage their own affairs, own and administer property, and regulate religious instruction. The State can regulate secular activities associated with religion and make laws for social welfare and reform.",
+      "category": "Constitution & Fundamental Rights",
+      "keywords": [
+        "article 25",
+        "freedom of religion",
+        "conscience",
+        "religious denomination",
+        "article 26",
+        "secular"
+      ],
+      "act_name": "Constitution of India, 1950",
+      "source_url": "https://legislative.gov.in/constitution-of-india/",
+      "section": "Articles 25-28"
+    },
+    {
+      "id": "cons-1",
+      "question": "Who is a consumer under the Consumer Protection Act, 2019?",
+      "answer": "Section 2(7) defines a consumer as a person who buys goods or hires or avails services for consideration, including online and offline transactions, and includes a beneficiary of such goods or services. A person who buys goods or avails services for a commercial purpose is generally excluded, but buying for self-employment or livelihood is not treated as a commercial purpose. The Act also covers unfair contracts and product liability.",
+      "category": "Consumer Protection Act, 2019",
+      "keywords": [
+        "consumer",
+        "section 2(7)",
+        "commercial purpose",
+        "goods",
+        "services",
+        "online purchase",
+        "beneficiary"
+      ],
+      "act_name": "Consumer Protection Act, 2019",
+      "source_url": "https://consumerhelpline.gov.in/",
+      "section": "Section 2(7)",
+      "effective_date": "20 July 2020"
+    },
+    {
+      "id": "cons-2",
+      "question": "What are my rights as a consumer under the Consumer Protection Act, 2019?",
+      "answer": "Section 2(9) recognises six consumer rights: the right to safety; the right to be informed about the quality, quantity, potency, purity, standard and price of goods or services; the right to access a variety of goods and services at competitive prices; the right to be heard; the right to seek redressal against unfair or restrictive trade practices or unscrupulous exploitation; and the right to consumer education. These rights apply to both goods and services.",
+      "category": "Consumer Protection Act, 2019",
+      "keywords": [
+        "consumer rights",
+        "section 2(9)",
+        "right to safety",
+        "right to be informed",
+        "redressal",
+        "consumer education"
+      ],
+      "act_name": "Consumer Protection Act, 2019",
+      "source_url": "https://consumerhelpline.gov.in/",
+      "section": "Section 2(9)",
+      "effective_date": "20 July 2020"
+    },
+    {
+      "id": "cons-3",
+      "question": "Where should I file a consumer complaint?",
+      "answer": "You can file a complaint before the District Consumer Disputes Redressal Commission, the State Commission or the National Commission depending on the value of the goods or services and the compensation claimed. Under the 2021 jurisdiction rules, the District Commission generally handles claims up to Rs 50 lakh, the State Commission handles claims above Rs 50 lakh and up to Rs 2 crore, and the National Commission handles claims above Rs 2 crore. Complaints can be filed online through the e-Daakhil portal.",
+      "category": "Consumer Protection Act, 2019",
+      "keywords": [
+        "consumer complaint",
+        "district commission",
+        "state commission",
+        "national commission",
+        "jurisdiction",
+        "e-daakhil",
+        "50 lakh"
+      ],
+      "act_name": "Consumer Protection Act, 2019",
+      "source_url": "https://edaakhil.nic.in/",
+      "section": "Sections 34, 47 and 58",
+      "effective_date": "20 July 2020"
+    },
+    {
+      "id": "cons-4",
+      "question": "What is the time limit for filing a consumer complaint?",
+      "answer": "Section 69 says a consumer complaint must be filed within two years from the date on which the cause of action arose. The District, State or National Commission may allow a complaint after two years if the complainant shows sufficient cause for the delay. It is still best to file as early as possible, because evidence and witnesses become harder to secure over time.",
+      "category": "Consumer Protection Act, 2019",
+      "keywords": [
+        "limitation",
+        "two years",
+        "section 69",
+        "delay",
+        "consumer complaint",
+        "cause of action"
+      ],
+      "act_name": "Consumer Protection Act, 2019",
+      "source_url": "https://consumerhelpline.gov.in/",
+      "section": "Section 69",
+      "effective_date": "20 July 2020"
+    },
+    {
+      "id": "cons-5",
+      "question": "What can a consumer commission order for a defective product?",
+      "answer": "Under Section 39, the District Commission can direct the opposite party to remove the defect, replace the goods with new goods of similar description, return the price paid, pay compensation for loss or injury suffered, and discontinue an unfair or restrictive trade practice. It can also order the opposite party to pay costs. Similar powers are available to the State and National Commissions.",
+      "category": "Consumer Protection Act, 2019",
+      "keywords": [
+        "defective product",
+        "section 39",
+        "refund",
+        "replacement",
+        "repair",
+        "compensation",
+        "consumer commission"
+      ],
+      "act_name": "Consumer Protection Act, 2019",
+      "source_url": "https://consumerhelpline.gov.in/",
+      "section": "Section 39",
+      "effective_date": "20 July 2020"
+    },
+    {
+      "id": "cons-6",
+      "question": "What counts as a deficiency in service?",
+      "answer": "Section 2(11) defines a deficiency as a shortcoming, imperfection, defect or inadequacy in the quality, nature or manner of performance of a service, including those required to be maintained by law. It covers poor, delayed or incomplete service by banks, insurers, hospitals, telecom companies, builders, airlines and other service providers. A consumer can claim repair, refund, compensation or other relief for a deficiency.",
+      "category": "Consumer Protection Act, 2019",
+      "keywords": [
+        "deficiency in service",
+        "section 2(11)",
+        "service",
+        "bank",
+        "insurance",
+        "hospital",
+        "compensation"
+      ],
+      "act_name": "Consumer Protection Act, 2019",
+      "source_url": "https://consumerhelpline.gov.in/",
+      "section": "Section 2(11)",
+      "effective_date": "20 July 2020"
+    },
+    {
+      "id": "cons-7",
+      "question": "What is an unfair trade practice under consumer law?",
+      "answer": "Section 2(47) defines an unfair trade practice to include false or misleading representations about the quality, quantity, price or usefulness of goods or services, misleading advertisements, bait advertising, and unfair or deceptive methods of selling. The Consumer Protection Act also deals separately with misleading advertisements. A consumer can complain to the commission and, in serious cases, the Central Consumer Protection Authority can act.",
+      "category": "Consumer Protection Act, 2019",
+      "keywords": [
+        "unfair trade practice",
+        "section 2(47)",
+        "misleading advertisement",
+        "false representation",
+        "bait advertising",
+        "ccpa"
+      ],
+      "act_name": "Consumer Protection Act, 2019",
+      "source_url": "https://consumeraffairs.nic.in/",
+      "section": "Section 2(47)",
+      "effective_date": "20 July 2020"
+    },
+    {
+      "id": "cons-8",
+      "question": "What is product liability under the Consumer Protection Act, 2019?",
+      "answer": "Chapter VI (Sections 82 to 87) introduces product liability. A manufacturer or product service provider can be held liable for a defective product or deficient service that causes harm, and a seller can be liable in specified situations such as altering the product or failing to exercise reasonable care. The consumer may claim compensation for death, personal injury, property damage or mental agony caused by the defect.",
+      "category": "Consumer Protection Act, 2019",
+      "keywords": [
+        "product liability",
+        "section 82",
+        "manufacturer",
+        "seller",
+        "defective product",
+        "harm",
+        "compensation"
+      ],
+      "act_name": "Consumer Protection Act, 2019",
+      "source_url": "https://consumeraffairs.nic.in/",
+      "section": "Sections 82-87",
+      "effective_date": "20 July 2020"
+    },
+    {
+      "id": "cons-9",
+      "question": "What do the e-commerce rules require online sellers to do?",
+      "answer": "The Consumer Protection (E-Commerce) Rules, 2020 require e-commerce entities to display the identity, address and contact details of sellers, provide accurate product details, appoint a grievance officer, acknowledge a consumer complaint within 48 hours and resolve it within one month. They also prohibit unfair trade practices, misleading advertisements and manipulation of prices. Marketplace platforms must help consumers contact sellers and must not refuse to take back defective or spurious goods.",
+      "category": "Consumer Protection Act, 2019",
+      "keywords": [
+        "e-commerce rules 2020",
+        "online seller",
+        "marketplace",
+        "grievance officer",
+        "48 hours",
+        "one month",
+        "refund"
+      ],
+      "act_name": "Consumer Protection Act, 2019",
+      "source_url": "https://consumeraffairs.nic.in/",
+      "section": "E-Commerce Rules, 2020",
+      "effective_date": "23 July 2020"
+    },
+    {
+      "id": "cons-10",
+      "question": "What is the role of the Central Consumer Protection Authority?",
+      "answer": "The Central Consumer Protection Authority (CCPA), established under Section 10 of the Consumer Protection Act, 2019, protects and promotes consumer rights. It can inquire into unfair trade practices and misleading advertisements, order recall of unsafe goods, order refund or replacement, impose penalties, and issue guidelines. It can also act against false or misleading advertisements under Section 89.",
+      "category": "Consumer Protection Act, 2019",
+      "keywords": [
+        "central consumer protection authority",
+        "ccpa",
+        "section 10",
+        "misleading advertisement",
+        "recall",
+        "penalty",
+        "consumer rights"
+      ],
+      "act_name": "Consumer Protection Act, 2019",
+      "source_url": "https://consumeraffairs.nic.in/",
+      "section": "Section 10",
+      "effective_date": "20 July 2020"
+    },
+    {
+      "id": "cons-11",
+      "question": "Can consumer disputes be settled through mediation?",
+      "answer": "Yes. Chapter V of the Consumer Protection Act, 2019 (Sections 74 to 81) provides for mediation. A consumer commission may refer a dispute to mediation with the consent of the parties, and a mediated settlement has the same effect as an order of the commission. Mediation can be faster and less formal than a full hearing, but it is voluntary and either party can refuse it.",
+      "category": "Consumer Protection Act, 2019",
+      "keywords": [
+        "mediation",
+        "section 74",
+        "consumer dispute",
+        "settlement",
+        "consumer commission",
+        "alternative dispute resolution"
+      ],
+      "act_name": "Consumer Protection Act, 2019",
+      "source_url": "https://consumerhelpline.gov.in/",
+      "section": "Sections 74-81",
+      "effective_date": "20 July 2020"
+    },
+    {
+      "id": "cons-12",
+      "question": "How do I contact the National Consumer Helpline?",
+      "answer": "The National Consumer Helpline number is 1915. You can also register a grievance on the National Consumer Helpline portal or file a formal complaint through the e-Daakhil portal. The helpline can guide you on your rights, the documents needed and the correct commission, but it does not decide legal disputes. For a binding remedy you must file before the appropriate consumer commission.",
+      "category": "Consumer Protection Act, 2019",
+      "keywords": [
+        "national consumer helpline",
+        "1915",
+        "grievance",
+        "e-daakhil",
+        "consumer complaint",
+        "helpline"
+      ],
+      "act_name": "Consumer Protection Act, 2019",
+      "source_url": "https://consumerhelpline.gov.in/",
+      "section": "Helpline and e-Daakhil",
+      "effective_date": "20 July 2020"
+    },
+    {
+      "id": "it-1",
+      "question": "What does the Information Technology Act, 2000 cover?",
+      "answer": "The Information Technology Act, 2000 provides the legal framework for electronic records, digital signatures, electronic governance and computer-related offences. It gives legal recognition to electronic records and digital signatures, regulates certifying authorities, protects sensitive personal data held by bodies corporate, and creates offences such as unauthorised access, identity theft, cheating by personation and publishing obscene material. It also provides a safe harbour for intermediaries that follow due diligence.",
+      "category": "Information Technology Act, 2000",
+      "keywords": [
+        "it act",
+        "information technology act 2000",
+        "electronic records",
+        "digital signature",
+        "cyber offences",
+        "intermediary"
+      ],
+      "act_name": "Information Technology Act, 2000",
+      "source_url": "https://www.meity.gov.in/",
+      "effective_date": "17 October 2000"
+    },
+    {
+      "id": "it-2",
+      "question": "Are electronic records legally valid in India?",
+      "answer": "Yes. Section 4 of the Information Technology Act, 2000 gives legal recognition to electronic records where the law requires information to be in writing or printed form. Section 7 deals with retention of electronic records, and Section 13 sets rules for the time and place of dispatch and receipt of electronic records. Certain documents, such as negotiable instruments and wills, are excluded from the general electronic-record rules.",
+      "category": "Information Technology Act, 2000",
+      "keywords": [
+        "electronic record",
+        "section 4",
+        "legal recognition",
+        "section 7",
+        "section 13",
+        "digital document",
+        "e-contract"
+      ],
+      "act_name": "Information Technology Act, 2000",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Sections 4, 7 and 13",
+      "effective_date": "17 October 2000"
+    },
+    {
+      "id": "it-3",
+      "question": "What is a digital signature under the IT Act?",
+      "answer": "A digital signature is an electronic method of authenticating an electronic record using asymmetric cryptography and a Digital Signature Certificate issued by a licensed certifying authority. Section 3 provides for authentication of electronic records, Section 5 gives legal recognition to digital signatures, and Section 35 deals with the issue of Digital Signature Certificates. The IT Act also recognises other forms of electronic signature notified by the Central Government.",
+      "category": "Information Technology Act, 2000",
+      "keywords": [
+        "digital signature",
+        "section 3",
+        "section 5",
+        "digital signature certificate",
+        "certifying authority",
+        "electronic signature"
+      ],
+      "act_name": "Information Technology Act, 2000",
+      "source_url": "https://www.meity.gov.in/",
+      "section": "Sections 3, 5 and 35",
+      "effective_date": "17 October 2000"
+    },
+    {
+      "id": "it-4",
+      "question": "What is the penalty for damaging a computer or computer system?",
+      "answer": "Section 43 of the IT Act makes a person liable to pay compensation for unauthorised access, downloading, copying or extracting data, introducing a computer contaminant, damaging a computer resource, disrupting a computer system, or denying access to an authorised person. Section 66 makes dishonest or fraudulent acts covered by Section 43 a criminal offence punishable with imprisonment up to three years, a fine up to five lakh rupees, or both.",
+      "category": "Information Technology Act, 2000",
+      "keywords": [
+        "section 43",
+        "section 66",
+        "computer damage",
+        "unauthorised access",
+        "hacking",
+        "computer contaminant",
+        "penalty"
+      ],
+      "act_name": "Information Technology Act, 2000",
+      "source_url": "https://www.meity.gov.in/",
+      "section": "Sections 43 and 66",
+      "effective_date": "17 October 2000"
+    },
+    {
+      "id": "it-5",
+      "question": "Can I claim compensation if a company leaks my personal data?",
+      "answer": "Section 43A of the IT Act allows a person to claim compensation from a body corporate that possesses, deals with or handles sensitive personal data and fails to implement reasonable security practices, causing wrongful loss or gain. The Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011 set out what counts as sensitive personal data and the security practices expected. The Digital Personal Data Protection Act, 2023 adds a separate data-protection framework.",
+      "category": "Information Technology Act, 2000",
+      "keywords": [
+        "section 43a",
+        "data breach",
+        "sensitive personal data",
+        "spdi rules 2011",
+        "compensation",
+        "privacy",
+        "dpdp act"
+      ],
+      "act_name": "Information Technology Act, 2000",
+      "source_url": "https://www.meity.gov.in/",
+      "section": "Section 43A",
+      "effective_date": "17 October 2000"
+    },
+    {
+      "id": "it-6",
+      "question": "What is identity theft under the IT Act?",
+      "answer": "Section 66C punishes identity theft: fraudulently or dishonestly making use of another person's electronic signature, password or any other unique identification feature. The offence is punishable with imprisonment up to three years and a fine up to one lakh rupees. This covers misuse of passwords, digital signatures, Aadhaar-related identifiers, SIM details and similar unique credentials.",
+      "category": "Information Technology Act, 2000",
+      "keywords": [
+        "identity theft",
+        "section 66c",
+        "password",
+        "electronic signature",
+        "unique identification",
+        "fake profile"
+      ],
+      "act_name": "Information Technology Act, 2000",
+      "source_url": "https://cybercrime.gov.in/",
+      "section": "Section 66C",
+      "effective_date": "17 October 2000"
+    },
+    {
+      "id": "it-7",
+      "question": "What is cheating by personation using a computer?",
+      "answer": "Section 66D covers cheating by personation using a computer resource or communication device. It applies where a person pretends to be someone else, or knowingly substitutes one person for another, to cheat. The offence is punishable with imprisonment up to three years and a fine up to one lakh rupees. Fake profiles, impersonation scams and some online job or loan frauds can fall under this provision.",
+      "category": "Information Technology Act, 2000",
+      "keywords": [
+        "section 66d",
+        "cheating by personation",
+        "fake profile",
+        "impersonation",
+        "online fraud",
+        "computer resource"
+      ],
+      "act_name": "Information Technology Act, 2000",
+      "source_url": "https://cybercrime.gov.in/",
+      "section": "Section 66D",
+      "effective_date": "17 October 2000"
+    },
+    {
+      "id": "it-8",
+      "question": "What is the punishment for publishing obscene material online?",
+      "answer": "Section 67 punishes publishing or transmitting obscene material in electronic form. For a first conviction, the punishment can be imprisonment up to three years and a fine up to five lakh rupees; for a subsequent conviction, imprisonment up to five years and a fine up to ten lakh rupees. Separate provisions deal with sexually explicit material and material depicting children, and the POCSO Act also applies to child sexual abuse material.",
+      "category": "Information Technology Act, 2000",
+      "keywords": [
+        "section 67",
+        "obscene material",
+        "online obscenity",
+        "publishing",
+        "electronic form",
+        "child sexual abuse material",
+        "pocso"
+      ],
+      "act_name": "Information Technology Act, 2000",
+      "source_url": "https://cybercrime.gov.in/",
+      "section": "Section 67",
+      "effective_date": "17 October 2000"
+    },
+    {
+      "id": "it-9",
+      "question": "What is the penalty for disclosing confidential information under the IT Act?",
+      "answer": "Section 72 punishes a person who has secured access to an electronic record, book, register, correspondence or other material under the IT Act and discloses it to another person without the consent of the person concerned. The punishment can be imprisonment up to two years, a fine up to one lakh rupees, or both. This provision protects confidentiality of information obtained by public servants and other authorised persons.",
+      "category": "Information Technology Act, 2000",
+      "keywords": [
+        "section 72",
+        "confidentiality",
+        "disclosure",
+        "electronic record",
+        "privacy",
+        "public servant"
+      ],
+      "act_name": "Information Technology Act, 2000",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 72",
+      "effective_date": "17 October 2000"
+    },
+    {
+      "id": "it-10",
+      "question": "Are social media platforms liable for user posts?",
+      "answer": "Section 79 gives intermediaries, such as social media platforms and internet service providers, a safe harbour from liability for third-party information if they comply with the Act and the due-diligence rules. The Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021 require intermediaries to publish rules, appoint grievance officers, act on complaints and remove certain unlawful content within specified timelines. Safe harbour is not available if the intermediary is involved in the offence or fails to follow the rules.",
+      "category": "Information Technology Act, 2000",
+      "keywords": [
+        "section 79",
+        "intermediary",
+        "social media",
+        "safe harbour",
+        "due diligence",
+        "it rules 2021",
+        "grievance officer"
+      ],
+      "act_name": "Information Technology Act, 2000",
+      "source_url": "https://www.meity.gov.in/",
+      "section": "Section 79",
+      "effective_date": "17 October 2000"
+    },
+    {
+      "id": "it-11",
+      "question": "Are contracts made online legally enforceable?",
+      "answer": "Yes, contracts formed through electronic means are generally enforceable. Section 10A of the IT Act provides that contracts formed through electronic means are not unenforceable solely because they are in electronic form. The ordinary law of contract still applies: there must be offer, acceptance, consideration, lawful object, capacity and free consent. Documents such as wills, trusts and negotiable instruments are governed by separate rules and may not be created electronically in the same way.",
+      "category": "Information Technology Act, 2000",
+      "keywords": [
+        "electronic contract",
+        "section 10a",
+        "online contract",
+        "e-contract",
+        "offer",
+        "acceptance",
+        "enforceable"
+      ],
+      "act_name": "Information Technology Act, 2000",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 10A",
+      "effective_date": "17 October 2000"
+    },
+    {
+      "id": "bns-1",
+      "question": "What is the Bharatiya Nyaya Sanhita, 2023?",
+      "answer": "The Bharatiya Nyaya Sanhita, 2023 (BNS) is the new general criminal law of India. It replaced the Indian Penal Code, 1860 and came into force on 1 July 2024. The BNS reorganises offences and punishments, adds some new offences such as snatching and organised crime, and uses updated language. Old IPC section numbers no longer apply, although many offences are similar in substance.",
+      "category": "Bharatiya Nyaya Sanhita, 2023",
+      "keywords": [
+        "bns",
+        "bharatiya nyaya sanhita",
+        "indian penal code",
+        "ipc",
+        "criminal law",
+        "1 july 2024"
+      ],
+      "act_name": "Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bns-2",
+      "question": "What is the punishment for theft under the BNS?",
+      "answer": "Theft is defined in Section 303 of the Bharatiya Nyaya Sanhita, 2023 (earlier Section 378 of the IPC). The general punishment is imprisonment up to three years, or fine, or both. Theft in a dwelling house, theft of a motor vehicle and other aggravated forms can attract higher punishment under the same section. The property must be movable and taken without the owner's consent with dishonest intention.",
+      "category": "Bharatiya Nyaya Sanhita, 2023",
+      "keywords": [
+        "theft",
+        "section 303",
+        "bns",
+        "stolen property",
+        "punishment",
+        "movable property"
+      ],
+      "act_name": "Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 303",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bns-3",
+      "question": "What is snatching under the BNS?",
+      "answer": "Section 304 of the Bharatiya Nyaya Sanhita, 2023 creates the offence of snatching. It applies where a person suddenly or quickly seizes, grabs or tears away movable property from a person or their possession with the intention of taking it dishonestly. The punishment can be imprisonment up to three years and a fine. Snatching is a new standalone offence and is different from ordinary theft.",
+      "category": "Bharatiya Nyaya Sanhita, 2023",
+      "keywords": [
+        "snatching",
+        "section 304",
+        "bns",
+        "chain snatching",
+        "mobile snatching",
+        "punishment"
+      ],
+      "act_name": "Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 304",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bns-4",
+      "question": "What is the punishment for murder under the BNS?",
+      "answer": "Murder is punishable under Section 103 of the Bharatiya Nyaya Sanhita, 2023 (earlier Section 302 of the IPC). The court may impose death or imprisonment for life, and the offender is also liable to pay a fine. Murder by a group of five or more persons on grounds such as race, caste or community can attract separate aggravated punishment. The facts and intention behind the killing determine whether the offence is murder or a lesser offence such as culpable homicide.",
+      "category": "Bharatiya Nyaya Sanhita, 2023",
+      "keywords": [
+        "murder",
+        "section 103",
+        "bns",
+        "death penalty",
+        "life imprisonment",
+        "culpable homicide",
+        "killing"
+      ],
+      "act_name": "Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 103",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bns-5",
+      "question": "What is the punishment for attempt to murder?",
+      "answer": "Attempt to murder is punishable under Section 109 of the Bharatiya Nyaya Sanhita, 2023 (earlier Section 307 of the IPC). Where hurt is not caused, the punishment can be imprisonment up to ten years and a fine. Where hurt is caused, the court may impose imprisonment for life, or imprisonment up to ten years, and a fine. The prosecution must prove an intention or knowledge that would have amounted to murder if death had resulted.",
+      "category": "Bharatiya Nyaya Sanhita, 2023",
+      "keywords": [
+        "attempt to murder",
+        "section 109",
+        "bns",
+        "attempt",
+        "hurt",
+        "punishment"
+      ],
+      "act_name": "Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 109",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bns-6",
+      "question": "What is the punishment for cheating under the BNS?",
+      "answer": "Cheating is dealt with in Section 318 of the Bharatiya Nyaya Sanhita, 2023 (earlier Sections 415 and 420 of the IPC). Cheating that dishonestly induces a person to deliver property or to alter or destroy a valuable security can be punished with imprisonment up to seven years and a fine. Simple cheating can attract a lower punishment. Online frauds, fake job offers and impersonation scams may also involve other offences.",
+      "category": "Bharatiya Nyaya Sanhita, 2023",
+      "keywords": [
+        "cheating",
+        "section 318",
+        "bns",
+        "fraud",
+        "online fraud",
+        "420",
+        "punishment"
+      ],
+      "act_name": "Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 318",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bns-7",
+      "question": "What is criminal breach of trust under the BNS?",
+      "answer": "Criminal breach of trust is covered by Section 316 of the Bharatiya Nyaya Sanhita, 2023 (earlier Sections 405 and 406 of the IPC). It applies where a person entrusted with property, or with dominion over it, dishonestly misappropriates it, converts it to their own use, or disposes of it in violation of the trust. The general punishment is imprisonment up to five years, or fine, or both, with higher punishment for aggravated cases.",
+      "category": "Bharatiya Nyaya Sanhita, 2023",
+      "keywords": [
+        "criminal breach of trust",
+        "section 316",
+        "bns",
+        "entrusted property",
+        "misappropriation",
+        "punishment"
+      ],
+      "act_name": "Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 316",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bns-8",
+      "question": "What is criminal intimidation under the BNS?",
+      "answer": "Criminal intimidation is punishable under Section 351 of the Bharatiya Nyaya Sanhita, 2023 (earlier Sections 503 and 506 of the IPC). It applies where a person threatens another with injury to their person, reputation or property, or to the person or reputation of someone they care about, to cause alarm or force them to do or omit an act. The general punishment is imprisonment up to two years, or fine, or both; a threat of death or grievous hurt can attract up to seven years and a fine.",
+      "category": "Bharatiya Nyaya Sanhita, 2023",
+      "keywords": [
+        "criminal intimidation",
+        "section 351",
+        "bns",
+        "threat",
+        "extortion",
+        "punishment"
+      ],
+      "act_name": "Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 351",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bns-9",
+      "question": "What is defamation under the BNS?",
+      "answer": "Defamation is punishable under Section 356 of the Bharatiya Nyaya Sanhita, 2023 (earlier Sections 499 and 500 of the IPC). It covers words, signs or visible representations that harm a person's reputation, intending to harm or knowing that they will harm it. The punishment can be simple imprisonment up to two years, or fine, or both, or community service. Truth published in the public interest and certain good-faith communications are among the recognised exceptions.",
+      "category": "Bharatiya Nyaya Sanhita, 2023",
+      "keywords": [
+        "defamation",
+        "section 356",
+        "bns",
+        "reputation",
+        "libel",
+        "slander",
+        "community service"
+      ],
+      "act_name": "Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 356",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bns-10",
+      "question": "What is the punishment for rape under the BNS?",
+      "answer": "Rape is defined in Section 63 and punished under Section 64 of the Bharatiya Nyaya Sanhita, 2023. The punishment is rigorous imprisonment of not less than ten years, which may extend to imprisonment for life, and a fine. Aggravated forms of rape carry higher minimum sentences. A survivor can report at any police station, including through a zero FIR, and is entitled to free legal aid and a medical examination under the applicable procedure.",
+      "category": "Bharatiya Nyaya Sanhita, 2023",
+      "keywords": [
+        "rape",
+        "section 64",
+        "bns",
+        "sexual violence",
+        "survivor",
+        "punishment",
+        "medical examination"
+      ],
+      "act_name": "Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Sections 63 and 64",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bns-11",
+      "question": "What is sexual harassment under the BNS?",
+      "answer": "Section 75 of the Bharatiya Nyaya Sanhita, 2023 (earlier Section 354A of the IPC) punishes sexual harassment. It covers unwelcome physical contact and advances, a demand or request for sexual favours, showing pornography against a woman's will, and making sexually coloured remarks. The punishment can be imprisonment up to three years, or fine, or both. Workplace sexual harassment is also covered by the POSH Act, 2013, which provides a separate complaint mechanism.",
+      "category": "Bharatiya Nyaya Sanhita, 2023",
+      "keywords": [
+        "sexual harassment",
+        "section 75",
+        "bns",
+        "354a",
+        "workplace",
+        "posh act",
+        "punishment"
+      ],
+      "act_name": "Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 75",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bns-12",
+      "question": "What is stalking under the BNS?",
+      "answer": "Stalking is punishable under Section 78 of the Bharatiya Nyaya Sanhita, 2023 (earlier Section 354D of the IPC). It covers following a woman, contacting her repeatedly despite a clear indication of disinterest, or monitoring her use of the internet, email or other electronic communication. The first conviction can attract imprisonment up to three years and a fine; a subsequent conviction can attract up to five years and a fine. Exceptions apply to lawful business or official purposes.",
+      "category": "Bharatiya Nyaya Sanhita, 2023",
+      "keywords": [
+        "stalking",
+        "section 78",
+        "bns",
+        "following",
+        "online stalking",
+        "cyberstalking",
+        "punishment"
+      ],
+      "act_name": "Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 78",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bns-13",
+      "question": "What is cruelty by a husband or his relatives?",
+      "answer": "Section 85 of the Bharatiya Nyaya Sanhita, 2023 (earlier Section 498A of the IPC) punishes cruelty by a husband or his relatives towards a woman. Cruelty includes conduct likely to drive a woman to suicide or cause grave injury or danger to her life, limb or health, and harassment for dowry. The punishment can be imprisonment up to three years and a fine. A woman can also seek protection and maintenance under civil laws.",
+      "category": "Bharatiya Nyaya Sanhita, 2023",
+      "keywords": [
+        "cruelty",
+        "section 85",
+        "bns",
+        "498a",
+        "husband",
+        "dowry harassment",
+        "domestic violence"
+      ],
+      "act_name": "Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 85",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bns-14",
+      "question": "What is dowry death under the BNS?",
+      "answer": "Dowry death is punishable under Section 80 of the Bharatiya Nyaya Sanhita, 2023 (earlier Section 304B of the IPC). It applies where a woman dies from burns, bodily injury or otherwise than under normal circumstances within seven years of her marriage, and there is evidence that she was subjected to cruelty or harassment by her husband or his relatives for dowry. The punishment is imprisonment of not less than seven years, which may extend to imprisonment for life.",
+      "category": "Bharatiya Nyaya Sanhita, 2023",
+      "keywords": [
+        "dowry death",
+        "section 80",
+        "bns",
+        "304b",
+        "dowry",
+        "seven years",
+        "punishment"
+      ],
+      "act_name": "Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 80",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bns-15",
+      "question": "What is the punishment for death caused by negligent driving?",
+      "answer": "Section 106 of the Bharatiya Nyaya Sanhita, 2023 deals with death caused by a rash or negligent act, including driving. The punishment can be imprisonment up to five years and a fine. Where the driver causes death by rash or negligent driving and escapes from the spot without reporting the incident to a police officer or magistrate, the punishment can extend to ten years and a fine. Insurance and compensation claims are dealt with separately under the Motor Vehicles Act.",
+      "category": "Bharatiya Nyaya Sanhita, 2023",
+      "keywords": [
+        "negligent driving",
+        "section 106",
+        "bns",
+        "accident",
+        "hit and run",
+        "death",
+        "punishment"
+      ],
+      "act_name": "Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 106",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bns-16",
+      "question": "Is adultery a crime in India?",
+      "answer": "No. The Supreme Court struck down Section 497 of the Indian Penal Code in Joseph Shine v. Union of India (2018), and the Bharatiya Nyaya Sanhita, 2023 does not retain adultery as a criminal offence. Adultery can still be relevant in matrimonial law, for example as a ground for divorce or judicial separation under personal laws. It can also affect maintenance or custody issues in some circumstances.",
+      "category": "Bharatiya Nyaya Sanhita, 2023",
+      "keywords": [
+        "adultery",
+        "section 497",
+        "joseph shine",
+        "divorce",
+        "matrimonial",
+        "not a crime"
+      ],
+      "act_name": "Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bnss-1",
+      "question": "What is the Bharatiya Nagarik Suraksha Sanhita, 2023?",
+      "answer": "The Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS) is the new criminal procedure law of India. It replaced the Code of Criminal Procedure, 1973 and came into force on 1 July 2024. It governs the registration of FIRs, investigation, arrest, bail, trial procedure, maintenance and victim compensation. The BNSS also introduces electronic communication, zero FIR and some new timelines.",
+      "category": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "keywords": [
+        "bnss",
+        "bharatiya nagarik suraksha sanhita",
+        "criminal procedure",
+        "crpc",
+        "fir",
+        "bail",
+        "1 july 2024"
+      ],
+      "act_name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bnss-2",
+      "question": "How do I file an FIR under the BNSS?",
+      "answer": "Under Section 173 of the Bharatiya Nagarik Suraksha Sanhita, 2023, information about a cognizable offence can be given to the officer in charge of a police station orally, in writing or by electronic communication. The police must reduce it to writing, read it over to the informant, have it signed, and give the informant a copy free of cost. If the police refuse to register the FIR, you can take the matter to the Superintendent of Police or the Magistrate.",
+      "category": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "keywords": [
+        "fir",
+        "section 173",
+        "bnss",
+        "police station",
+        "cognizable offence",
+        "free copy",
+        "complaint"
+      ],
+      "act_name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 173",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bnss-3",
+      "question": "What is a zero FIR?",
+      "answer": "A zero FIR is an FIR registered at a police station even if the offence did not occur within that station's jurisdiction. Under Section 173 of the BNSS, information about a cognizable offence can be given irrespective of the area where the offence was committed. The police station registers the case with a zero number and then transfers it to the police station that has jurisdiction. This prevents a victim from being sent from one police station to another.",
+      "category": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "keywords": [
+        "zero fir",
+        "section 173",
+        "bnss",
+        "jurisdiction",
+        "police station",
+        "transfer"
+      ],
+      "act_name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 173",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bnss-4",
+      "question": "What can I do if the police refuse to register my FIR?",
+      "answer": "If the police refuse to register an FIR for a cognizable offence, you can send the substance of your complaint in writing to the Superintendent of Police under Section 173(4) of the BNSS. If the Superintendent also fails to act, you can approach the Magistrate under Section 175(3), and the Magistrate may direct an investigation. You can also use the state police complaint portal or the Police Complaints Authority where available.",
+      "category": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "keywords": [
+        "fir refused",
+        "police refusal",
+        "section 173(4)",
+        "section 175(3)",
+        "superintendent of police",
+        "magistrate",
+        "complaint"
+      ],
+      "act_name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Sections 173(4) and 175(3)",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bnss-5",
+      "question": "What are my rights when I am arrested?",
+      "answer": "An arrested person must be informed of the grounds of arrest and has the right to inform a relative or friend. Under Section 38 of the BNSS, the person has the right to meet and consult a legal practitioner during interrogation. Under Section 58, the person must be produced before a Magistrate within 24 hours of arrest, excluding journey time. The person also has the right to be examined by a medical officer and to apply for bail.",
+      "category": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "keywords": [
+        "arrest rights",
+        "section 38",
+        "section 47",
+        "section 58",
+        "grounds of arrest",
+        "lawyer",
+        "24 hours",
+        "relative"
+      ],
+      "act_name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Sections 38, 47 and 58",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bnss-6",
+      "question": "Can a woman be arrested at night?",
+      "answer": "Section 43(5) of the BNSS says that no woman should be arrested after sunset and before sunrise. An exception can be made only with the prior permission of a Judicial Magistrate, and the arrest must follow the conditions imposed. A woman police officer should ordinarily be present when a woman is arrested. These safeguards protect the dignity and safety of women during arrest.",
+      "category": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "keywords": [
+        "arrest of woman",
+        "section 43",
+        "bnss",
+        "night arrest",
+        "sunset",
+        "sunrise",
+        "magistrate",
+        "woman police officer"
+      ],
+      "act_name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 43",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bnss-7",
+      "question": "How does bail work under the BNSS?",
+      "answer": "Bailable offences generally carry a right to bail, while non-bailable offences require the court to exercise its discretion under Section 480 of the BNSS. The court considers the nature of the offence, the evidence, the risk of flight, the risk of tampering with evidence and the safety of witnesses. Bail can be granted with conditions such as sureties, passport surrender or regular attendance at the police station.",
+      "category": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "keywords": [
+        "bail",
+        "section 480",
+        "bnss",
+        "bailable offence",
+        "non-bailable",
+        "surety",
+        "conditions"
+      ],
+      "act_name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 480",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bnss-8",
+      "question": "What is anticipatory bail?",
+      "answer": "Anticipatory bail is protection granted before arrest to a person who apprehends arrest in a non-bailable offence. Under Section 482 of the BNSS, the person can apply to the Court of Session or the High Court. The court may grant bail with conditions, and the protection can continue until the end of the trial unless the court directs otherwise. It is not a blanket immunity, and the court can cancel it for misuse or changed circumstances.",
+      "category": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "keywords": [
+        "anticipatory bail",
+        "section 482",
+        "bnss",
+        "pre-arrest bail",
+        "sessions court",
+        "high court",
+        "non-bailable"
+      ],
+      "act_name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 482",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bnss-9",
+      "question": "What is default bail?",
+      "answer": "Default bail, also called statutory bail, arises when the police fail to complete the investigation and file a chargesheet within the prescribed period. Under Section 187 of the BNSS, an accused held in custody is entitled to bail if the investigation is not completed within 60 or 90 days, depending on the punishment for the offence. The accused must apply for bail, and the right is lost if the chargesheet is filed before the application is decided.",
+      "category": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "keywords": [
+        "default bail",
+        "statutory bail",
+        "section 187",
+        "bnss",
+        "60 days",
+        "90 days",
+        "chargesheet",
+        "custody"
+      ],
+      "act_name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 187",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bnss-10",
+      "question": "What is a chargesheet?",
+      "answer": "A chargesheet, formally called a police report, is filed by the police after completing an investigation. Under Section 193 of the BNSS, the officer in charge of the police station forwards the report to the Magistrate, along with the documents and evidence relied on. If the evidence is insufficient, the police may file a final report and the Magistrate decides whether to accept it or order further investigation.",
+      "category": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "keywords": [
+        "chargesheet",
+        "police report",
+        "section 193",
+        "bnss",
+        "investigation",
+        "magistrate",
+        "final report"
+      ],
+      "act_name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 193",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bnss-11",
+      "question": "Can I claim maintenance from my husband or children?",
+      "answer": "Section 144 of the BNSS allows a wife, child or parent who is unable to maintain themselves to apply to a Magistrate for a monthly maintenance allowance. The court considers the applicant's needs and the other person's income and capacity to pay. The order can be enforced through the court, and arrears can be recovered. Maintenance can also be claimed under personal laws and the Domestic Violence Act, 2005.",
+      "category": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "keywords": [
+        "maintenance",
+        "section 144",
+        "bnss",
+        "wife",
+        "children",
+        "parents",
+        "monthly allowance",
+        "magistrate"
+      ],
+      "act_name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 144",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bnss-12",
+      "question": "How can a crime victim get compensation?",
+      "answer": "Section 396 of the BNSS requires the State to prepare a victim compensation scheme and allows the court to order compensation for a victim or their dependants. Compensation can cover loss of earnings, medical expenses, funeral expenses, pain and suffering, and loss of dependency. The District Legal Services Authority or State Legal Services Authority administers the scheme, and the victim or their legal heir can apply.",
+      "category": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "keywords": [
+        "victim compensation",
+        "section 396",
+        "bnss",
+        "victim",
+        "legal services authority",
+        "dependants",
+        "compensation"
+      ],
+      "act_name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 396",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "bnss-13",
+      "question": "Can I file a private criminal complaint before a Magistrate?",
+      "answer": "Yes. If the police do not register or investigate your complaint, or if the offence is non-cognizable, you can file a private complaint before the Magistrate. Under the BNSS, the Magistrate examines the complainant and witnesses on oath and may take cognizance if there is sufficient ground to proceed. The Magistrate can also direct the police to investigate the matter.",
+      "category": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "keywords": [
+        "private complaint",
+        "magistrate",
+        "bnss",
+        "non-cognizable",
+        "cognizance",
+        "police complaint",
+        "examination"
+      ],
+      "act_name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "cyber-1",
+      "question": "I think I am a victim of online fraud. What should I do immediately?",
+      "answer": "Act quickly. Call the national cybercrime financial fraud helpline on 1930 and report the incident on the National Cyber Crime Reporting Portal at cybercrime.gov.in. Inform your bank or payment app at once and ask them to freeze the affected account or block the card. Preserve screenshots, transaction IDs, UPI reference numbers, phone numbers, chat logs and bank statements. Reporting within the first few hours gives the best chance of stopping the money trail.",
+      "category": "Cybercrime & Online Fraud",
+      "keywords": [
+        "online fraud",
+        "1930",
+        "cybercrime portal",
+        "bank",
+        "freeze account",
+        "golden hour",
+        "transaction id"
+      ],
+      "act_name": "Information Technology Act, 2000 & Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://cybercrime.gov.in/"
+    },
+    {
+      "id": "cyber-2",
+      "question": "I lost money in a UPI fraud. Can I get it back?",
+      "answer": "You may be able to recover the money if you report quickly. Call 1930, file a complaint on cybercrime.gov.in, and inform your bank or UPI app immediately so the transaction can be flagged. Under the RBI's customer-protection rules, a customer who reports an unauthorised electronic transaction within three working days may have zero liability if the fraud was not due to the customer's negligence. Recovery depends on how quickly the receiving account is frozen and what evidence is available.",
+      "category": "Cybercrime & Online Fraud",
+      "keywords": [
+        "upi fraud",
+        "cyber crime",
+        "cybercrime",
+        "online fraud",
+        "upi",
+        "money lost",
+        "refund",
+        "zero liability",
+        "rbi",
+        "three working days",
+        "1930",
+        "bank"
+      ],
+      "act_name": "Information Technology Act, 2000 & Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://www.rbi.org.in/"
+    },
+    {
+      "id": "cyber-3",
+      "question": "Someone asked for my OTP and I shared it. What should I do?",
+      "answer": "Call your bank immediately and ask them to block the card, account or UPI access and to flag the transaction as unauthorised. Change your banking passwords and PINs from a safe device, and report the incident on 1930 and cybercrime.gov.in. A genuine bank, police officer or government official will never ask for your OTP, PIN, CVV or password. Keep records of the call, messages and transaction details.",
+      "category": "Cybercrime & Online Fraud",
+      "keywords": [
+        "otp fraud",
+        "shared otp",
+        "phishing",
+        "bank fraud",
+        "block card",
+        "cybercrime",
+        "password"
+      ],
+      "act_name": "Information Technology Act, 2000 & Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://cybercrime.gov.in/"
+    },
+    {
+      "id": "cyber-4",
+      "question": "What is the punishment for hacking someone's computer or account?",
+      "answer": "Hacking or unauthorised access can attract both civil and criminal consequences. Section 43 of the IT Act allows the affected person to claim compensation for damage, while Section 66 makes dishonest or fraudulent computer-related acts punishable with imprisonment up to three years, a fine up to five lakh rupees, or both. If the hacking involves identity theft or cheating, Sections 66C and 66D may also apply, and the BNS cheating provisions can apply to the underlying fraud.",
+      "category": "Cybercrime & Online Fraud",
+      "keywords": [
+        "hacking",
+        "section 66",
+        "it act",
+        "unauthorised access",
+        "account hacked",
+        "punishment",
+        "compensation"
+      ],
+      "act_name": "Information Technology Act, 2000 & Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://cybercrime.gov.in/",
+      "section": "Sections 43, 66, 66C and 66D"
+    },
+    {
+      "id": "cyber-5",
+      "question": "Someone created a fake profile using my photos. What can I do?",
+      "answer": "Report the fake profile to the platform using its impersonation or reporting tool and ask for immediate removal. Preserve screenshots, the profile URL, the username and any messages before reporting. You can also file a complaint on cybercrime.gov.in and at the nearest police station. Creating a fake profile to deceive or harass can attract Section 66C or 66D of the IT Act and offences such as cheating, defamation or criminal intimidation under the BNS.",
+      "category": "Cybercrime & Online Fraud",
+      "keywords": [
+        "fake profile",
+        "impersonation",
+        "identity theft",
+        "section 66c",
+        "section 66d",
+        "social media",
+        "report"
+      ],
+      "act_name": "Information Technology Act, 2000 & Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://cybercrime.gov.in/",
+      "section": "Sections 66C and 66D"
+    },
+    {
+      "id": "cyber-6",
+      "question": "I am being blackmailed with private photos online. What should I do?",
+      "answer": "Do not pay the person and do not send more photos or money. Preserve the evidence by taking screenshots of the messages, profile, payment demands and phone numbers, and report immediately on cybercrime.gov.in or by calling 1930. You can also inform the platform and the local police. Sextortion can involve criminal intimidation and extortion under the BNS, and publishing or transmitting private sexual material can attract offences under the IT Act. Reporting is confidential and you are not the person who did anything wrong.",
+      "category": "Cybercrime & Online Fraud",
+      "keywords": [
+        "sextortion",
+        "blackmail",
+        "private photos",
+        "morphed images",
+        "extortion",
+        "cybercrime",
+        "do not pay"
+      ],
+      "act_name": "Information Technology Act, 2000 & Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://cybercrime.gov.in/"
+    },
+    {
+      "id": "cyber-7",
+      "question": "Someone is stalking or harassing me online. What are my options?",
+      "answer": "Preserve screenshots, messages, call records and profile links, then report the accounts to the platform and file a complaint on cybercrime.gov.in or at the police station. Stalking is punishable under Section 78 of the BNS, including repeated contact and monitoring a woman's internet or electronic communication. Other offences such as criminal intimidation, defamation or sexual harassment may also apply depending on the messages. If there is an immediate threat, call 112.",
+      "category": "Cybercrime & Online Fraud",
+      "keywords": [
+        "cyberstalking",
+        "online harassment",
+        "stalking",
+        "section 78",
+        "bns",
+        "threat",
+        "report",
+        "112"
+      ],
+      "act_name": "Information Technology Act, 2000 & Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://cybercrime.gov.in/",
+      "section": "Section 78, BNS"
+    },
+    {
+      "id": "cyber-8",
+      "question": "I paid for a job offer online and it turned out to be fake. What can I do?",
+      "answer": "Report the fraud on 1930 and cybercrime.gov.in, and inform your bank immediately if you paid by card, UPI or net banking. Keep the job advertisement, emails, chat messages, payment receipts and the company or recruiter details. Fake job offers can involve cheating by personation under Section 66D of the IT Act and cheating under Section 318 of the BNS. Do not pay any further processing fee, security deposit or training charge.",
+      "category": "Cybercrime & Online Fraud",
+      "keywords": [
+        "job fraud",
+        "fake job offer",
+        "online job scam",
+        "section 66d",
+        "section 318",
+        "refund",
+        "1930"
+      ],
+      "act_name": "Information Technology Act, 2000 & Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://cybercrime.gov.in/",
+      "section": "Section 66D, IT Act; Section 318, BNS"
+    },
+    {
+      "id": "cyber-9",
+      "question": "What is a digital arrest scam?",
+      "answer": "In a digital arrest scam, a fraudster poses as a police officer, CBI officer, customs official or courier employee and claims that you are involved in a crime, then demands money over a video call to avoid arrest. No genuine agency arrests a person over a video call or demands payment to close a case. Disconnect the call, do not share personal or bank details, and report the number and call details on 1930 or cybercrime.gov.in. If you are threatened, call 112.",
+      "category": "Cybercrime & Online Fraud",
+      "keywords": [
+        "digital arrest",
+        "fake police",
+        "video call scam",
+        "cbi scam",
+        "courier scam",
+        "1930",
+        "112"
+      ],
+      "act_name": "Information Technology Act, 2000 & Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://cybercrime.gov.in/"
+    },
+    {
+      "id": "cyber-10",
+      "question": "What should I do if my card or bank account is used without my permission?",
+      "answer": "Inform your bank immediately, block the card or account, and ask for the transaction dispute form. Report the unauthorised transaction on 1930 and cybercrime.gov.in. Under RBI rules, your liability depends on how quickly you report: zero liability may apply if you report within three working days without negligence, and limited liability may apply for reports within four to seven working days. If the bank does not resolve the complaint, you can approach the RBI Ombudsman.",
+      "category": "Cybercrime & Online Fraud",
+      "keywords": [
+        "card fraud",
+        "unauthorised transaction",
+        "bank fraud",
+        "rbi ombudsman",
+        "chargeback",
+        "zero liability",
+        "block card"
+      ],
+      "act_name": "Information Technology Act, 2000 & Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://www.rbi.org.in/"
+    },
+    {
+      "id": "cyber-11",
+      "question": "What is the punishment for child sexual abuse material online?",
+      "answer": "Child sexual abuse material is a serious offence under the Protection of Children from Sexual Offences Act, 2012 and Section 67B of the IT Act. It is illegal to create, download, store, transmit, publish or forward such material. Report it immediately on cybercrime.gov.in, call 112, or contact Childline on 1098. Do not forward the material to anyone, because sharing it can itself be an offence. The identity of the child is protected by law.",
+      "category": "Cybercrime & Online Fraud",
+      "keywords": [
+        "child sexual abuse material",
+        "csam",
+        "pocso",
+        "section 67b",
+        "childline 1098",
+        "report",
+        "do not forward"
+      ],
+      "act_name": "Information Technology Act, 2000 & Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://cybercrime.gov.in/",
+      "section": "Section 67B, IT Act; POCSO Act, 2012"
+    },
+    {
+      "id": "cyber-12",
+      "question": "What evidence should I preserve after a cybercrime?",
+      "answer": "Preserve screenshots of the messages, profile pages, payment pages and transaction confirmations; save the URL, username, phone number and email address; keep bank statements, UPI reference numbers, card statements and receipts; and do not delete chats or reformat the device. If possible, export the chat or email with its headers. A clear timeline of what happened, with dates and amounts, helps the police and the bank act faster. Report first, then organise the evidence.",
+      "category": "Cybercrime & Online Fraud",
+      "keywords": [
+        "cybercrime evidence",
+        "screenshots",
+        "transaction id",
+        "bank statement",
+        "chat logs",
+        "preserve evidence",
+        "timeline"
+      ],
+      "act_name": "Information Technology Act, 2000 & Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://cybercrime.gov.in/"
+    },
+    {
+      "id": "cyber-13",
+      "question": "My social media account was hacked. How do I recover it and report it?",
+      "answer": "Use the platform's account-recovery and hacked-account reporting tools immediately, change the password from a secure device, enable two-factor authentication and review connected apps and sessions. Inform friends and followers not to trust messages or payment requests from the account. If the hacker posted illegal content, defrauded people or stole money, report the incident on cybercrime.gov.in and call 1930 for financial fraud. Keep screenshots of the compromised account and any suspicious activity.",
+      "category": "Cybercrime & Online Fraud",
+      "keywords": [
+        "account hacked",
+        "social media hack",
+        "password reset",
+        "two factor authentication",
+        "report",
+        "cybercrime"
+      ],
+      "act_name": "Information Technology Act, 2000 & Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://cybercrime.gov.in/"
+    },
+    {
+      "id": "women-1",
+      "question": "What legal protection is available against workplace sexual harassment?",
+      "answer": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, commonly called the POSH Act, protects women from sexual harassment at the workplace. Section 2(n) defines sexual harassment to include unwelcome physical contact or advances, a demand or request for sexual favours, sexually coloured remarks, showing pornography, and any other unwelcome physical, verbal or non-verbal conduct of a sexual nature. It also covers quid pro quo harassment and a hostile work environment.",
+      "category": "Women's Legal Rights",
+      "keywords": [
+        "posh act",
+        "sexual harassment",
+        "workplace",
+        "section 2(n)",
+        "hostile work environment",
+        "quid pro quo",
+        "women"
+      ],
+      "act_name": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+      "source_url": "https://wcd.nic.in/",
+      "section": "Section 2(n)",
+      "effective_date": "9 December 2013"
+    },
+    {
+      "id": "women-2",
+      "question": "How do I file a sexual harassment complaint at the workplace?",
+      "answer": "You can file a written complaint with the Internal Committee (IC) of your workplace. Under the POSH Act, the complaint should ordinarily be made within three months of the incident, and the IC can extend the time by another three months if it is satisfied that circumstances prevented you from complaining earlier. The IC must complete the inquiry within the prescribed timeline, maintain confidentiality and may recommend interim relief such as transfer, leave or restraint on the respondent during the inquiry.",
+      "category": "Women's Legal Rights",
+      "keywords": [
+        "posh complaint",
+        "internal committee",
+        "three months",
+        "interim relief",
+        "workplace harassment",
+        "inquiry",
+        "confidentiality"
+      ],
+      "act_name": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+      "source_url": "https://wcd.nic.in/",
+      "section": "Sections 9 and 12",
+      "effective_date": "9 December 2013"
+    },
+    {
+      "id": "women-3",
+      "question": "What must an employer do to prevent sexual harassment at work?",
+      "answer": "Under Section 19 of the POSH Act, an employer must provide a safe working environment, display the penal consequences of sexual harassment, constitute an Internal Committee in every office or branch with ten or more workers, organise awareness and training programmes, provide facilities for the inquiry, treat sexual harassment as misconduct under the service rules, and submit an annual report on complaints. Failure to comply can attract a penalty up to fifty thousand rupees under Section 26, with higher consequences for repeated non-compliance.",
+      "category": "Women's Legal Rights",
+      "keywords": [
+        "employer duties",
+        "posh act",
+        "internal committee",
+        "ten employees",
+        "training",
+        "annual report",
+        "penalty",
+        "section 26"
+      ],
+      "act_name": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+      "source_url": "https://wcd.nic.in/",
+      "section": "Sections 19 and 26",
+      "effective_date": "9 December 2013"
+    },
+    {
+      "id": "women-4",
+      "question": "What counts as domestic violence under the law?",
+      "answer": "Section 3 of the Protection of Women from Domestic Violence Act, 2005 defines domestic violence broadly. It includes physical abuse, sexual abuse, verbal and emotional abuse, and economic abuse. It also covers any act, omission or conduct that harms or injures the health, safety, life, limb or well-being of a woman, or tends to do so, and includes harassment for dowry. The Act protects women in a domestic relationship, including wives, live-in partners, mothers, sisters and daughters.",
+      "category": "Women's Legal Rights",
+      "keywords": [
+        "domestic violence",
+        "section 3",
+        "physical abuse",
+        "emotional abuse",
+        "economic abuse",
+        "sexual abuse",
+        "domestic relationship"
+      ],
+      "act_name": "Protection of Women from Domestic Violence Act, 2005",
+      "source_url": "https://wcd.nic.in/",
+      "section": "Section 3",
+      "effective_date": "26 October 2006"
+    },
+    {
+      "id": "women-5",
+      "question": "What orders can a court give under the Domestic Violence Act?",
+      "answer": "A Magistrate can pass a protection order under Section 18, a residence order under Section 19, a monetary relief order under Section 20, a custody order under Section 21, and a compensation order under Section 22. A woman can also seek interim relief and help from a Protection Officer. For immediate help, call 112 or the women's helpline on 181. The application can be filed by the woman herself or by a Protection Officer or other authorised person on her behalf.",
+      "category": "Women's Legal Rights",
+      "keywords": [
+        "domestic violence remedies",
+        "protection order",
+        "residence order",
+        "monetary relief",
+        "custody",
+        "protection officer",
+        "181"
+      ],
+      "act_name": "Protection of Women from Domestic Violence Act, 2005",
+      "source_url": "https://wcd.nic.in/",
+      "section": "Sections 18-22",
+      "effective_date": "26 October 2006"
+    },
+    {
+      "id": "women-6",
+      "question": "What is the law against giving or demanding dowry?",
+      "answer": "The Dowry Prohibition Act, 1961 prohibits giving, taking or abetting the giving or taking of dowry. Section 3 punishes giving or taking dowry with imprisonment up to five years and a fine up to fifteen thousand rupees or the value of the dowry, whichever is more. Section 4 punishes demanding dowry with imprisonment up to two years and a fine up to ten thousand rupees. A demand for dowry can also amount to cruelty or dowry death under the BNS.",
+      "category": "Women's Legal Rights",
+      "keywords": [
+        "dowry",
+        "dowry prohibition act",
+        "section 3",
+        "section 4",
+        "demanding dowry",
+        "punishment",
+        "marriage"
+      ],
+      "act_name": "Dowry Prohibition Act, 1961",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Sections 3 and 4"
+    },
+    {
+      "id": "women-7",
+      "question": "What is dowry death?",
+      "answer": "Section 80 of the Bharatiya Nyaya Sanhita, 2023 (earlier Section 304B of the IPC) deals with dowry death. If a woman dies from burns, bodily injury or otherwise than under normal circumstances within seven years of her marriage, and there is evidence that she was subjected to cruelty or harassment by her husband or his relatives for dowry, the death is treated as dowry death. The punishment is imprisonment of not less than seven years, which may extend to life.",
+      "category": "Women's Legal Rights",
+      "keywords": [
+        "dowry death",
+        "section 80",
+        "bns",
+        "seven years",
+        "dowry harassment",
+        "death",
+        "punishment"
+      ],
+      "act_name": "Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 80",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "women-8",
+      "question": "What is the law against cruelty by a husband or his family?",
+      "answer": "Section 85 of the Bharatiya Nyaya Sanhita, 2023 (earlier Section 498A of the IPC) punishes cruelty by a husband or his relatives towards a woman. Cruelty includes conduct likely to drive a woman to suicide or cause grave injury or danger to her life, limb or health, and harassment for dowry. The punishment can be imprisonment up to three years and a fine. A woman can also seek protection, residence and maintenance under civil laws.",
+      "category": "Women's Legal Rights",
+      "keywords": [
+        "cruelty",
+        "section 85",
+        "bns",
+        "498a",
+        "husband",
+        "in-laws",
+        "dowry harassment",
+        "punishment"
+      ],
+      "act_name": "Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 85",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "women-9",
+      "question": "Can a wife claim maintenance from her husband?",
+      "answer": "Yes. Section 144 of the BNSS allows a wife who is unable to maintain herself to apply to a Magistrate for monthly maintenance. The court considers the husband's income, assets and liabilities and the wife's needs. Maintenance can also be claimed under personal laws and under the Domestic Violence Act, 2005. A maintenance order can be enforced through the court, and arrears can be recovered.",
+      "category": "Women's Legal Rights",
+      "keywords": [
+        "maintenance",
+        "wife",
+        "section 144",
+        "bnss",
+        "monthly allowance",
+        "husband",
+        "personal law"
+      ],
+      "act_name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 144",
+      "effective_date": "1 July 2024"
+    },
+    {
+      "id": "women-10",
+      "question": "How many weeks of maternity leave am I entitled to?",
+      "answer": "Under the Maternity Benefit Act, 1961, as amended in 2017, a woman with fewer than two surviving children is entitled to 26 weeks of paid maternity leave. A woman with two or more surviving children is entitled to 12 weeks. An adoptive mother or a commissioning mother is entitled to 12 weeks from the date the child is handed over. Establishments with fifty or more employees must provide a crèche, and the employer may allow work from home after the leave period.",
+      "category": "Women's Legal Rights",
+      "keywords": [
+        "maternity leave",
+        "26 weeks",
+        "12 weeks",
+        "maternity benefit act",
+        "paid leave",
+        "adoptive mother",
+        "creche"
+      ],
+      "act_name": "Maternity Benefit Act, 1961",
+      "source_url": "https://wcd.nic.in/",
+      "section": "Sections 5 and 11A",
+      "effective_date": "1 April 2017"
+    },
+    {
+      "id": "women-11",
+      "question": "Do daughters have equal rights in ancestral property?",
+      "answer": "The Hindu Succession (Amendment) Act, 2005 made daughters coparceners by birth in Hindu undivided family property, giving them rights equal to sons. A daughter can seek partition and can dispose of her share. The Supreme Court has clarified the scope of the amendment in several cases, and the result can depend on whether a partition had already taken place and on the family's specific history. For a family-specific dispute, consult a lawyer and keep the relevant property and family records.",
+      "category": "Women's Legal Rights",
+      "keywords": [
+        "property rights",
+        "daughter",
+        "coparcener",
+        "hindu succession act",
+        "ancestral property",
+        "partition",
+        "inheritance"
+      ],
+      "act_name": "Hindu Succession (Amendment) Act, 2005",
+      "source_url": "https://www.indiacode.nic.in/",
+      "section": "Section 6"
+    },
+    {
+      "id": "women-12",
+      "question": "Is instant triple talaq illegal in India?",
+      "answer": "Yes. The Muslim Women (Protection of Rights on Marriage) Act, 2019 makes instant triple talaq void and illegal. Pronouncing instant triple talaq is punishable with imprisonment up to three years and a fine. A married Muslim woman whose husband pronounces instant triple talaq can seek subsistence allowance for herself and her children and custody of her minor children. She can also seek other remedies under the law.",
+      "category": "Women's Legal Rights",
+      "keywords": [
+        "triple talaq",
+        "instant talaq",
+        "muslim women",
+        "2019 act",
+        "void",
+        "subsistence allowance",
+        "custody"
+      ],
+      "act_name": "Muslim Women (Protection of Rights on Marriage) Act, 2019",
+      "source_url": "https://www.indiacode.nic.in/",
+      "effective_date": "19 September 2019"
+    },
+    {
+      "id": "women-13",
+      "question": "What helplines can a woman use in an emergency?",
+      "answer": "Call 112 for immediate police or emergency help. The national women's helpline is 181, which provides support and referrals for women in distress. Childline on 1098 helps children in need of care and protection. You can also file an online complaint with the National Commission for Women through its website, or contact the District Legal Services Authority for free legal aid. For a crime, you can file a zero FIR at any police station.",
+      "category": "Women's Legal Rights",
+      "keywords": [
+        "women helpline",
+        "181",
+        "112",
+        "1098",
+        "national commission for women",
+        "free legal aid",
+        "emergency"
+      ],
+      "act_name": "Multiple Acts protecting women's rights",
+      "source_url": "https://ncw.nic.in/"
+    },
+    {
+      "id": "women-14",
+      "question": "Are women entitled to free legal aid?",
+      "answer": "Yes. Under the Legal Services Authorities Act, 1987, women are among the categories entitled to free legal services. This can include a free lawyer, help with drafting and filing, and exemption from court fees in eligible cases. You can apply to the District Legal Services Authority in your district, the State Legal Services Authority or the National Legal Services Authority. Bring identity proof and the documents related to your case.",
+      "category": "Women's Legal Rights",
+      "keywords": [
+        "free legal aid",
+        "legal services authority",
+        "nalsa",
+        "dlsa",
+        "woman",
+        "court fees",
+        "lawyer"
+      ],
+      "act_name": "Legal Services Authorities Act, 1987",
+      "source_url": "https://nalsa.gov.in/",
+      "section": "Section 12"
+    },
+    {
+      "id": "women-15",
+      "question": "What is the legal age of marriage for a girl?",
+      "answer": "The legal age of marriage is 18 years for a girl and 21 years for a boy under the Prohibition of Child Marriage Act, 2006. A child marriage is voidable at the option of the child who was married before the legal age. Performing, promoting or permitting a child marriage can attract imprisonment up to two years and a fine up to one lakh rupees. A Child Marriage Prohibition Officer can also seek an injunction to stop a child marriage.",
+      "category": "Women's Legal Rights",
+      "keywords": [
+        "child marriage",
+        "legal age",
+        "18 years",
+        "21 years",
+        "prohibition of child marriage act",
+        "voidable",
+        "punishment"
+      ],
+      "act_name": "Prohibition of Child Marriage Act, 2006",
+      "source_url": "https://wcd.nic.in/",
+      "section": "Sections 3, 9 and 10"
+    },
+    {
+      "id": "women-16",
+      "question": "What are the time limits for abortion in India?",
+      "answer": "The Medical Termination of Pregnancy Act, 1971, as amended in 2021, allows abortion up to 20 weeks on the opinion of one registered medical practitioner. Between 20 and 24 weeks, two registered medical practitioners must approve it for specified categories, such as survivors of rape, minors, women whose marital status changes, women with disabilities, and cases of fetal anomaly. Beyond 24 weeks, a Medical Board can allow termination for substantial fetal abnormalities. The woman's confidentiality is protected.",
+      "category": "Women's Legal Rights",
+      "keywords": [
+        "abortion",
+        "mtp act",
+        "20 weeks",
+        "24 weeks",
+        "medical board",
+        "reproductive rights",
+        "confidentiality"
+      ],
+      "act_name": "Medical Termination of Pregnancy Act, 1971",
+      "source_url": "https://wcd.nic.in/",
+      "section": "Sections 3 and 3B",
+      "effective_date": "24 September 2021"
+    },
+    {
+      "id": "mv-1",
+      "question": "What is the penalty for driving without a valid licence?",
+      "answer": "Driving a motor vehicle without a valid licence is an offence under Section 181 of the Motor Vehicles Act, 1988, as amended in 2019. The punishment can be imprisonment up to three months, a fine up to five thousand rupees, or both. The vehicle may also be seized in some circumstances. A learner's licence is valid only with the conditions and supervision required by law.",
+      "category": "Motor Vehicles Act, 1988",
+      "keywords": [
+        "driving without licence",
+        "section 181",
+        "fine",
+        "learner licence",
+        "motor vehicles act",
+        "punishment"
+      ],
+      "act_name": "Motor Vehicles Act, 1988",
+      "source_url": "https://morth.nic.in/",
+      "section": "Section 181"
+    },
+    {
+      "id": "mv-2",
+      "question": "What is the penalty for drunk driving?",
+      "answer": "Drunk driving is punishable under Section 185 of the Motor Vehicles Act, 1988. For a first offence, the punishment can be imprisonment up to six months, a fine up to ten thousand rupees, or both. For a second offence within three years, the punishment can be imprisonment up to two years, a fine up to fifteen thousand rupees, or both. A person may also be disqualified from holding a licence.",
+      "category": "Motor Vehicles Act, 1988",
+      "keywords": [
+        "drunk driving",
+        "section 185",
+        "alcohol",
+        "breath analyser",
+        "fine",
+        "licence disqualification"
+      ],
+      "act_name": "Motor Vehicles Act, 1988",
+      "source_url": "https://morth.nic.in/",
+      "section": "Section 185"
+    },
+    {
+      "id": "mv-3",
+      "question": "How much is the fine for over-speeding?",
+      "answer": "Under Section 183 of the Motor Vehicles Act, 1988, over-speeding can attract a fine of one thousand rupees for a light motor vehicle and two thousand rupees for a medium or heavy motor vehicle. For a subsequent offence, the fine can be two thousand rupees and four thousand rupees respectively. The court may also disqualify the driver from holding a licence for a specified period.",
+      "category": "Motor Vehicles Act, 1988",
+      "keywords": [
+        "over speeding",
+        "section 183",
+        "fine",
+        "speed limit",
+        "traffic challan",
+        "light motor vehicle"
+      ],
+      "act_name": "Motor Vehicles Act, 1988",
+      "source_url": "https://morth.nic.in/",
+      "section": "Section 183"
+    },
+    {
+      "id": "mv-4",
+      "question": "What is the penalty for driving without insurance?",
+      "answer": "Driving an uninsured vehicle is an offence under Section 196 of the Motor Vehicles Act, 1988. The punishment can be imprisonment up to three months, a fine of two thousand rupees, or both. For a subsequent offence, the fine can be four thousand rupees. Third-party insurance is mandatory for every motor vehicle used in a public place.",
+      "category": "Motor Vehicles Act, 1988",
+      "keywords": [
+        "without insurance",
+        "section 196",
+        "third party insurance",
+        "fine",
+        "uninsured vehicle",
+        "penalty"
+      ],
+      "act_name": "Motor Vehicles Act, 1988",
+      "source_url": "https://morth.nic.in/",
+      "section": "Section 196"
+    },
+    {
+      "id": "mv-5",
+      "question": "Is wearing a seat belt mandatory in a car?",
+      "answer": "Yes. Section 194B of the Motor Vehicles Act, 1988 requires the driver and passengers to wear seat belts where they are provided. Not wearing a seat belt can attract a fine of one thousand rupees. The rule applies to the driver and to passengers in the front and rear seats.",
+      "category": "Motor Vehicles Act, 1988",
+      "keywords": [
+        "seat belt",
+        "section 194b",
+        "car safety",
+        "fine",
+        "driver",
+        "passenger"
+      ],
+      "act_name": "Motor Vehicles Act, 1988",
+      "source_url": "https://morth.nic.in/",
+      "section": "Section 194B"
+    },
+    {
+      "id": "mv-6",
+      "question": "Is wearing a helmet mandatory for two-wheeler riders?",
+      "answer": "Yes. Section 194D of the Motor Vehicles Act, 1988 requires a person driving or riding a motorcycle to wear a protective helmet. Not wearing a helmet can attract a fine of one thousand rupees and disqualification from holding a licence for three months. The helmet should be of the prescribed standard and properly fastened.",
+      "category": "Motor Vehicles Act, 1988",
+      "keywords": [
+        "helmet",
+        "section 194d",
+        "two wheeler",
+        "motorcycle",
+        "fine",
+        "licence disqualification"
+      ],
+      "act_name": "Motor Vehicles Act, 1988",
+      "source_url": "https://morth.nic.in/",
+      "section": "Section 194D"
+    },
+    {
+      "id": "mv-7",
+      "question": "What should I do immediately after a road accident?",
+      "answer": "Stop the vehicle, secure the scene and call 112 for emergency help. Give first aid or take the injured person to a hospital if you can do so safely. Report the accident to the nearest police station and inform your insurer. Do not flee the scene. Section 134A of the Motor Vehicles Act, 1988 protects a Good Samaritan who helps an accident victim from civil or criminal liability for their actions, except in cases of gross negligence.",
+      "category": "Motor Vehicles Act, 1988",
+      "keywords": [
+        "road accident",
+        "112",
+        "good samaritan",
+        "section 134a",
+        "first aid",
+        "police report",
+        "insurance"
+      ],
+      "act_name": "Motor Vehicles Act, 1988",
+      "source_url": "https://morth.nic.in/",
+      "section": "Sections 134 and 134A"
+    },
+    {
+      "id": "mv-8",
+      "question": "Is third-party insurance compulsory for vehicles?",
+      "answer": "Yes. Section 146 of the Motor Vehicles Act, 1988 requires every motor vehicle used in a public place to be covered by a valid third-party insurance policy. Third-party insurance covers injury, death or property damage caused to another person. Driving without it is punishable under Section 196. Comprehensive insurance is optional but also covers damage to your own vehicle.",
+      "category": "Motor Vehicles Act, 1988",
+      "keywords": [
+        "third party insurance",
+        "section 146",
+        "compulsory insurance",
+        "motor insurance",
+        "vehicle",
+        "policy"
+      ],
+      "act_name": "Motor Vehicles Act, 1988",
+      "source_url": "https://morth.nic.in/",
+      "section": "Section 146"
+    },
+    {
+      "id": "mv-9",
+      "question": "How do I claim compensation for a road accident?",
+      "answer": "You can file a claim before the Motor Accident Claims Tribunal (MACT) under Section 166 of the Motor Vehicles Act, 1988. The claim can be made by the injured person or by the legal heirs of a person who died in the accident. The tribunal considers the accident, the negligence involved, the income and dependency of the victim, and the insurance policy. It can award compensation for medical expenses, loss of income, pain and suffering, and loss of dependency. It is best to file early and preserve the FIR, medical records and bills.",
+      "category": "Motor Vehicles Act, 1988",
+      "keywords": [
+        "motor accident claims tribunal",
+        "mact",
+        "section 166",
+        "compensation",
+        "road accident",
+        "insurance claim",
+        "death"
+      ],
+      "act_name": "Motor Vehicles Act, 1988",
+      "source_url": "https://morth.nic.in/",
+      "section": "Section 166"
+    },
+    {
+      "id": "mv-10",
+      "question": "What compensation is available in a hit-and-run accident?",
+      "answer": "Section 161 of the Motor Vehicles Act, 1988 provides compensation from the Solatium Fund for victims of hit-and-run accidents where the vehicle or driver cannot be traced. The prescribed amount is two lakh rupees for death and fifty thousand rupees for grievous hurt. A claim is made to the designated officer or the tribunal, and the police report and medical records are important. This is separate from a claim against a known vehicle or insurer.",
+      "category": "Motor Vehicles Act, 1988",
+      "keywords": [
+        "hit and run",
+        "section 161",
+        "solatium fund",
+        "compensation",
+        "two lakh",
+        "fifty thousand",
+        "grievous hurt"
+      ],
+      "act_name": "Motor Vehicles Act, 1988",
+      "source_url": "https://morth.nic.in/",
+      "section": "Section 161"
+    },
+    {
+      "id": "mv-11",
+      "question": "What is no-fault liability in a road accident?",
+      "answer": "Section 140 of the Motor Vehicles Act, 1988 provides no-fault liability, which means compensation can be claimed without proving that the owner or driver was negligent. The prescribed amount is fifty thousand rupees for death and twenty-five thousand rupees for grievous hurt. The claim is made against the owner and insurer of the vehicle involved. A separate claim for higher compensation can still be made before the Motor Accident Claims Tribunal.",
+      "category": "Motor Vehicles Act, 1988",
+      "keywords": [
+        "no fault liability",
+        "section 140",
+        "compensation",
+        "road accident",
+        "fifty thousand",
+        "twenty five thousand",
+        "grievous hurt"
+      ],
+      "act_name": "Motor Vehicles Act, 1988",
+      "source_url": "https://morth.nic.in/",
+      "section": "Section 140"
+    },
+    {
+      "id": "mv-12",
+      "question": "What happens if a minor drives a vehicle?",
+      "answer": "If a juvenile commits an offence of driving without a licence or driving a vehicle despite being underage, Section 199 of the Motor Vehicles Act, 1988 makes the guardian or the owner of the vehicle liable. The punishment can be imprisonment up to three years, a fine of twenty-five thousand rupees, or both. The vehicle's registration can be cancelled for twelve months, and the juvenile may be barred from obtaining a licence until the age of twenty-five.",
+      "category": "Motor Vehicles Act, 1988",
+      "keywords": [
+        "underage driving",
+        "minor driving",
+        "section 199",
+        "guardian liable",
+        "fine",
+        "registration cancelled",
+        "licence"
+      ],
+      "act_name": "Motor Vehicles Act, 1988",
+      "source_url": "https://morth.nic.in/",
+      "section": "Section 199"
+    },
+    {
+      "id": "mv-13",
+      "question": "Are digital vehicle documents valid during a traffic check?",
+      "answer": "Yes. The Ministry of Road Transport and Highways has advised that vehicle documents such as the driving licence, registration certificate, insurance and permit may be shown in electronic form through DigiLocker or the mParivahan app. The documents must be valid and legible. If an officer insists on a physical copy, you can ask for the applicable instructions from the transport department.",
+      "category": "Motor Vehicles Act, 1988",
+      "keywords": [
+        "digital documents",
+        "digilocker",
+        "mparivahan",
+        "driving licence",
+        "rc",
+        "traffic check",
+        "electronic"
+      ],
+      "act_name": "Motor Vehicles Act, 1988",
+      "source_url": "https://parivahan.gov.in/"
+    },
+    {
+      "id": "mv-14",
+      "question": "How do I pay or contest an e-challan?",
+      "answer": "You can check and pay an e-challan on the official e-challan or Parivahan portal, or at the designated traffic police counter. If you believe the challan is wrong, you can contest it before the court mentioned in the challan or follow the dispute process given by the issuing authority. Keep a copy of the payment receipt. Ignoring a challan can lead to additional fees or court action.",
+      "category": "Motor Vehicles Act, 1988",
+      "keywords": [
+        "e challan",
+        "traffic challan",
+        "pay challan",
+        "contest challan",
+        "parivahan",
+        "traffic police"
+      ],
+      "act_name": "Motor Vehicles Act, 1988",
+      "source_url": "https://parivahan.gov.in/"
+    },
+    {
+      "id": "rti-1",
+      "question": "What is the Right to Information Act, 2005?",
+      "answer": "The Right to Information Act, 2005 gives citizens the right to request information held by public authorities. Section 3 applies the right to all citizens, and Section 2(f) defines information broadly to include records, documents, memos, emails, opinions, advice, press releases, circulars, orders, logbooks, contracts, reports, papers, samples and models. The Act promotes transparency and accountability in government.",
+      "category": "Right to Information Act, 2005",
+      "keywords": [
+        "rti",
+        "right to information",
+        "public authority",
+        "transparency",
+        "section 3",
+        "section 2(f)",
+        "citizen"
+      ],
+      "act_name": "Right to Information Act, 2005",
+      "source_url": "https://rti.gov.in/",
+      "section": "Sections 2(f) and 3",
+      "effective_date": "12 October 2005"
+    },
+    {
+      "id": "rti-2",
+      "question": "How do I file a Right to Information application?",
+      "answer": "Write an application to the Public Information Officer (PIO) of the public authority that holds the information. You can submit it in person, by post or online through the RTI Online portal for central public authorities. Describe the information clearly, but you do not need to give a reason for seeking it. Pay the prescribed application fee and keep a copy of the application and receipt. If the information is held by another public authority, the PIO should transfer the application within five days under Section 6(3).",
+      "category": "Right to Information Act, 2005",
+      "keywords": [
+        "rti application",
+        "file rti",
+        "how to file rti",
+        "apply for rti",
+        "right to information application",
+        "public information officer",
+        "pio",
+        "rti online",
+        "section 6",
+        "fee",
+        "transfer"
+      ],
+      "act_name": "Right to Information Act, 2005",
+      "source_url": "https://rtionline.gov.in/",
+      "section": "Section 6",
+      "effective_date": "12 October 2005"
+    },
+    {
+      "id": "rti-3",
+      "question": "What is the fee for an RTI application?",
+      "answer": "For central public authorities, the application fee is ten rupees under the RTI Rules, 2012. The fee can be paid by cash, demand draft, banker's cheque, Indian Postal Order or the prescribed online method. Additional charges may apply for photocopies, printouts or inspection of records. Persons below the poverty line are exempt from the application fee. State public authorities may have their own fee rules.",
+      "category": "Right to Information Act, 2005",
+      "keywords": [
+        "rti fee",
+        "ten rupees",
+        "rti rules 2012",
+        "bpl",
+        "application fee",
+        "photocopy charges"
+      ],
+      "act_name": "Right to Information Act, 2005",
+      "source_url": "https://rti.gov.in/",
+      "section": "RTI Rules, 2012",
+      "effective_date": "12 October 2005"
+    },
+    {
+      "id": "rti-4",
+      "question": "How long does a public authority have to reply to an RTI request?",
+      "answer": "Under Section 7 of the RTI Act, the PIO should ordinarily provide the information within thirty days of receiving the application. If the information concerns the life or liberty of a person, the reply should be given within forty-eight hours. If third-party information is involved, the PIO may take up to forty days after giving the third party a chance to be heard. If no reply is received within the time limit, it is treated as a deemed refusal.",
+      "category": "Right to Information Act, 2005",
+      "keywords": [
+        "rti timeline",
+        "30 days",
+        "48 hours",
+        "life or liberty",
+        "40 days",
+        "deemed refusal",
+        "section 7"
+      ],
+      "act_name": "Right to Information Act, 2005",
+      "source_url": "https://rti.gov.in/",
+      "section": "Section 7",
+      "effective_date": "12 October 2005"
+    },
+    {
+      "id": "rti-5",
+      "question": "How do I file a first appeal under the RTI Act?",
+      "answer": "If the PIO does not reply within the time limit, refuses the request or gives incomplete or incorrect information, you can file a first appeal with the First Appellate Authority in the same public authority. The appeal should be filed within thirty days from the date of the decision or the expiry of the response period. There is no prescribed fee for the first appeal, and the appellate authority should decide it within thirty days, extendable to forty-five days with reasons.",
+      "category": "Right to Information Act, 2005",
+      "keywords": [
+        "first appeal",
+        "section 19",
+        "appellate authority",
+        "30 days",
+        "no fee",
+        "refusal",
+        "incomplete information"
+      ],
+      "act_name": "Right to Information Act, 2005",
+      "source_url": "https://rti.gov.in/",
+      "section": "Section 19(1)",
+      "effective_date": "12 October 2005"
+    },
+    {
+      "id": "rti-6",
+      "question": "How do I file a second appeal with the Information Commission?",
+      "answer": "If you are not satisfied with the first appeal decision, you can file a second appeal with the State Information Commission or the Central Information Commission, depending on the public authority. The second appeal should ordinarily be filed within ninety days of the first appeal decision, and the Commission may condone a delay if there is sufficient cause. The Commission can order disclosure, impose a penalty on the PIO and recommend disciplinary action.",
+      "category": "Right to Information Act, 2005",
+      "keywords": [
+        "second appeal",
+        "information commission",
+        "cic",
+        "sic",
+        "90 days",
+        "section 19(3)",
+        "penalty"
+      ],
+      "act_name": "Right to Information Act, 2005",
+      "source_url": "https://cic.gov.in/",
+      "section": "Section 19(3)",
+      "effective_date": "12 October 2005"
+    },
+    {
+      "id": "rti-7",
+      "question": "What information is exempt from disclosure under the RTI Act?",
+      "answer": "Section 8(1) lists exemptions, including information that would affect national security, sovereignty, integrity, strategic or scientific interests, foreign relations, commercial confidence, trade secrets, fiduciary relationships, cabinet papers, and personal information that has no public interest. Section 8(2) allows disclosure if the public interest in disclosure outweighs the harm to protected interests. Section 9 protects information that could endanger a person's life or physical safety, and Section 24 exempts certain intelligence and security agencies.",
+      "category": "Right to Information Act, 2005",
+      "keywords": [
+        "rti exemptions",
+        "section 8",
+        "national security",
+        "personal information",
+        "public interest",
+        "section 24",
+        "cabinet papers"
+      ],
+      "act_name": "Right to Information Act, 2005",
+      "source_url": "https://rti.gov.in/",
+      "section": "Sections 8, 9 and 24",
+      "effective_date": "12 October 2005"
+    },
+    {
+      "id": "rti-8",
+      "question": "Can I get personal information about a public official under RTI?",
+      "answer": "Section 8(1)(j) exempts personal information that has no relationship to any public activity or interest, or whose disclosure would cause unwarranted invasion of privacy. However, the exemption is not absolute: under Section 8(2), information can be disclosed if the public interest in disclosure outweighs the harm to privacy. Information about a public official's official duties, assets declared under service rules, or conduct in a public role may be disclosable depending on the facts.",
+      "category": "Right to Information Act, 2005",
+      "keywords": [
+        "personal information",
+        "section 8(1)(j)",
+        "privacy",
+        "public interest",
+        "public official",
+        "disclosure"
+      ],
+      "act_name": "Right to Information Act, 2005",
+      "source_url": "https://rti.gov.in/",
+      "section": "Section 8(1)(j) and 8(2)",
+      "effective_date": "12 October 2005"
+    },
+    {
+      "id": "rti-9",
+      "question": "What is the penalty for delaying or refusing an RTI reply?",
+      "answer": "Under Section 20 of the RTI Act, the Information Commission can impose a penalty of two hundred and fifty rupees per day on a PIO who refuses to receive an application, delays information without reasonable cause, or knowingly gives incorrect, incomplete or misleading information. The total penalty is capped at twenty-five thousand rupees. The Commission can also recommend disciplinary action against the PIO under the service rules.",
+      "category": "Right to Information Act, 2005",
+      "keywords": [
+        "rti penalty",
+        "section 20",
+        "250 per day",
+        "25000",
+        "public information officer",
+        "delay",
+        "disciplinary action"
+      ],
+      "act_name": "Right to Information Act, 2005",
+      "source_url": "https://rti.gov.in/",
+      "section": "Section 20",
+      "effective_date": "12 October 2005"
+    },
+    {
+      "id": "rti-10",
+      "question": "What is proactive disclosure under Section 4 of the RTI Act?",
+      "answer": "Section 4 requires every public authority to maintain and proactively publish information so that citizens need to file fewer RTI applications. The authority should publish its organisation, functions, duties, powers, decision-making process, budget, subsidy programmes, recipients of concessions, and other prescribed categories. It should update the information regularly and provide it in a accessible form, including electronic form where possible.",
+      "category": "Right to Information Act, 2005",
+      "keywords": [
+        "proactive disclosure",
+        "section 4",
+        "public authority",
+        "transparency",
+        "publish information",
+        "website"
+      ],
+      "act_name": "Right to Information Act, 2005",
+      "source_url": "https://rti.gov.in/",
+      "section": "Section 4",
+      "effective_date": "12 October 2005"
+    },
+    {
+      "id": "rti-11",
+      "question": "Can I use RTI to get information from a private company?",
+      "answer": "The RTI Act applies to public authorities, not to purely private bodies. Section 2(h) defines a public authority to include bodies owned, controlled or substantially financed by the government, and non-government organisations substantially financed by government funds. If a public authority holds information about a private company in its records, you can request that information from the public authority, subject to the exemptions in Section 8.",
+      "category": "Right to Information Act, 2005",
+      "keywords": [
+        "private company",
+        "public authority",
+        "section 2(h)",
+        "substantially financed",
+        "rti",
+        "records"
+      ],
+      "act_name": "Right to Information Act, 2005",
+      "source_url": "https://rti.gov.in/",
+      "section": "Section 2(h)",
+      "effective_date": "12 October 2005"
+    },
+    {
+      "id": "rti-12",
+      "question": "What can I do if the RTI officer does not reply at all?",
+      "answer": "If the PIO does not reply within thirty days, the request is treated as a deemed refusal. You can file a first appeal with the First Appellate Authority within thirty days, and if that fails, a second appeal with the Information Commission within ninety days. You can also file a complaint under Section 18 with the Information Commission about the delay. Keep proof of the application, fee payment and any reminders.",
+      "category": "Right to Information Act, 2005",
+      "keywords": [
+        "no reply",
+        "deemed refusal",
+        "first appeal",
+        "second appeal",
+        "section 18",
+        "complaint",
+        "information commission"
+      ],
+      "act_name": "Right to Information Act, 2005",
+      "source_url": "https://rti.gov.in/",
+      "section": "Sections 18 and 19",
+      "effective_date": "12 October 2005"
+    },
+    {
+      "id": "rti-13",
+      "question": "Are intelligence and security agencies exempt from RTI?",
+      "answer": "Section 24 exempts certain intelligence and security agencies listed in the Second Schedule, such as the Intelligence Bureau and the Research and Analysis Wing, from the RTI Act. However, the exemption does not apply to information about allegations of corruption or human rights violations. Even for exempt agencies, information can be sought if the public interest in disclosure outweighs the harm to national security.",
+      "category": "Right to Information Act, 2005",
+      "keywords": [
+        "exempt agencies",
+        "section 24",
+        "intelligence bureau",
+        "raw",
+        "human rights",
+        "corruption",
+        "second schedule"
+      ],
+      "act_name": "Right to Information Act, 2005",
+      "source_url": "https://rti.gov.in/",
+      "section": "Section 24",
+      "effective_date": "12 October 2005"
+    },
+    {
+      "id": "lab-1",
+      "question": "What can I do if my employer does not pay my salary?",
+      "answer": "Send a written demand to your employer and keep proof of it. If the salary remains unpaid, you can complain to the Labour Commissioner or the authority under the applicable wages law, file a claim for recovery of wages, or approach the civil court. Under the Industrial Disputes Act, 1947, a workman can also apply to the Labour Court for recovery of money due. Keep your appointment letter, salary slips, bank statements, attendance records and written communications.",
+      "category": "Employment & Labour Laws",
+      "keywords": [
+        "unpaid salary",
+        "salary not paid",
+        "employer",
+        "labour commissioner",
+        "wages",
+        "recovery",
+        "workman"
+      ],
+      "act_name": "Code on Wages, 2019 and Industrial Disputes Act, 1947",
+      "source_url": "https://labour.gov.in/"
+    },
+    {
+      "id": "lab-2",
+      "question": "Within how many days must an employer pay wages?",
+      "answer": "Under Section 17 of the Code on Wages, 2019, wages must be paid within seven days after the last day of the wage period. If an employee is dismissed, removed, resigned or retrenched, the wages due must be paid within two working days of the date of termination. The old Payment of Wages Act, 1936 also prescribes time limits, and state rules may add requirements. Delayed payment can be challenged before the labour authority.",
+      "category": "Employment & Labour Laws",
+      "keywords": [
+        "wage payment",
+        "seven days",
+        "two working days",
+        "section 17",
+        "code on wages",
+        "salary delay",
+        "termination"
+      ],
+      "act_name": "Code on Wages, 2019",
+      "source_url": "https://labour.gov.in/",
+      "section": "Section 17"
+    },
+    {
+      "id": "lab-3",
+      "question": "Is there a single minimum wage for all of India?",
+      "answer": "No. Minimum wages are fixed by the Central Government for scheduled employments in the central sphere and by State Governments for scheduled employments in their jurisdictions. Rates differ by state, employment, skill category and zone. The Code on Wages, 2019 provides a framework for minimum wages, but the actual rates are notified separately. Check the latest notification for your state and type of work.",
+      "category": "Employment & Labour Laws",
+      "keywords": [
+        "minimum wage",
+        "minimum wages act",
+        "state wage",
+        "scheduled employment",
+        "code on wages",
+        "salary"
+      ],
+      "act_name": "Code on Wages, 2019",
+      "source_url": "https://labour.gov.in/"
+    },
+    {
+      "id": "lab-4",
+      "question": "What is the rate for overtime work?",
+      "answer": "Under the Factories Act, 1948 and the Code on Wages, 2019, a worker who works beyond the normal working hours is entitled to overtime wages at twice the ordinary rate of wages. Overtime should be recorded in the attendance or wage register. The exact rules on maximum overtime and exemptions depend on the establishment and the state. If overtime is not paid, you can raise a wage claim before the labour authority.",
+      "category": "Employment & Labour Laws",
+      "keywords": [
+        "overtime",
+        "double wages",
+        "twice ordinary rate",
+        "factories act",
+        "code on wages",
+        "working hours"
+      ],
+      "act_name": "Code on Wages, 2019 and Factories Act, 1948",
+      "source_url": "https://labour.gov.in/"
+    },
+    {
+      "id": "lab-5",
+      "question": "What are the normal working hours in a factory?",
+      "answer": "Under the Factories Act, 1948, a worker should not ordinarily work more than forty-eight hours in a week or nine hours in a day. The weekly hours are spread over a specified number of days, and rest intervals and weekly holidays apply. Shops, offices and other establishments are governed by their state's Shops and Establishments Act, which may prescribe different opening hours and limits. Overtime must be paid at the prescribed higher rate.",
+      "category": "Employment & Labour Laws",
+      "keywords": [
+        "working hours",
+        "48 hours",
+        "nine hours",
+        "factories act",
+        "shops and establishments",
+        "weekly holiday",
+        "rest interval"
+      ],
+      "act_name": "Factories Act, 1948",
+      "source_url": "https://labour.gov.in/",
+      "section": "Sections 51 and 54"
+    },
+    {
+      "id": "lab-6",
+      "question": "How much provident fund is deducted from my salary?",
+      "answer": "Under the Employees' Provident Funds and Miscellaneous Provisions Act, 1952, an eligible employee contributes 12 percent of basic wages plus dearness allowance to the EPF, and the employer also contributes 12 percent. Of the employer's share, 8.33 percent ordinarily goes to the Employees' Pension Scheme, subject to the pensionable salary ceiling, and the balance goes to the EPF. The employer must deposit the contributions with the EPFO and credit them to your Universal Account Number.",
+      "category": "Employment & Labour Laws",
+      "keywords": [
+        "provident fund",
+        "epf",
+        "12 percent",
+        "employee contribution",
+        "employer contribution",
+        "eps",
+        "uan",
+        "epfo"
+      ],
+      "act_name": "Employees' Provident Funds and Miscellaneous Provisions Act, 1952",
+      "source_url": "https://www.epfindia.gov.in/"
+    },
+    {
+      "id": "lab-7",
+      "question": "What can I do if my employer does not deposit my PF?",
+      "answer": "You can check your passbook and contribution history through the EPFO member portal using your Universal Account Number. If contributions are missing, first raise a written complaint with the employer and keep proof. If it is not resolved, file a grievance on the EPFO portal or complain to the Regional Provident Fund Commissioner. The employer can be asked to pay the dues along with interest and damages under the EPF Act.",
+      "category": "Employment & Labour Laws",
+      "keywords": [
+        "pf not deposited",
+        "epfo complaint",
+        "pf passbook",
+        "uan",
+        "employer pf default",
+        "regional provident fund commissioner"
+      ],
+      "act_name": "Employees' Provident Funds and Miscellaneous Provisions Act, 1952",
+      "source_url": "https://www.epfindia.gov.in/"
+    },
+    {
+      "id": "lab-8",
+      "question": "When am I eligible for gratuity and how is it calculated?",
+      "answer": "Under the Payment of Gratuity Act, 1972, gratuity is generally payable after five years of continuous service. It is calculated as 15/26 of the last drawn wages for every completed year of service, with part of a year treated as a full year if it exceeds six months. The five-year condition is relaxed in cases of death or disablement. Gratuity up to twenty lakh rupees is exempt from income tax under the Income Tax Act. Apply to the employer in the prescribed form; if it is not paid, approach the Controlling Authority under the Act.",
+      "category": "Employment & Labour Laws",
+      "keywords": [
+        "gratuity",
+        "gratuity calculation",
+        "how is gratuity calculated",
+        "calculate gratuity",
+        "five years",
+        "15/26",
+        "payment of gratuity act",
+        "controlling authority",
+        "twenty lakh",
+        "full and final"
+      ],
+      "act_name": "Payment of Gratuity Act, 1972",
+      "source_url": "https://labour.gov.in/",
+      "section": "Section 4"
+    },
+    {
+      "id": "lab-9",
+      "question": "What is ESI and who is covered?",
+      "answer": "The Employees' State Insurance Act, 1948 provides medical, sickness, maternity, disablement and dependant benefits to covered employees. Establishments with the prescribed number of employees must register with the ESIC. The current wage ceiling for coverage is twenty-one thousand rupees per month, or twenty-five thousand rupees for persons with disability. The employee contributes 0.75 percent of wages and the employer contributes 3.25 percent. An insured person gets an ESIC card and access to ESIC hospitals and dispensaries.",
+      "category": "Employment & Labour Laws",
+      "keywords": [
+        "esi",
+        "esic",
+        "employees state insurance",
+        "medical benefit",
+        "wage ceiling",
+        "21000",
+        "employer contribution"
+      ],
+      "act_name": "Employees' State Insurance Act, 1948",
+      "source_url": "https://esic.gov.in/"
+    },
+    {
+      "id": "lab-10",
+      "question": "Am I entitled to an annual bonus from my employer?",
+      "answer": "The Payment of Bonus Act, 1965 applies to establishments with twenty or more employees and covers employees drawing wages up to the prescribed ceiling, currently twenty-one thousand rupees per month. Eligible employees are entitled to a minimum bonus of 8.33 percent and a maximum of 20 percent of the salary or wage earned during the accounting year, subject to the Act's calculations and set-offs. Bonuses above the statutory minimum depend on the employer's profits and the applicable formula.",
+      "category": "Employment & Labour Laws",
+      "keywords": [
+        "bonus",
+        "payment of bonus act",
+        "8.33 percent",
+        "20 percent",
+        "annual bonus",
+        "eligibility",
+        "21000"
+      ],
+      "act_name": "Payment of Bonus Act, 1965",
+      "source_url": "https://labour.gov.in/"
+    },
+    {
+      "id": "lab-11",
+      "question": "What can I do if I am terminated without notice or reason?",
+      "answer": "The remedy depends on your status and the terms of your employment. A workman covered by the Industrial Disputes Act, 1947 may challenge an illegal retrenchment or termination before the labour authority or Labour Court; if the termination is found unjustified, reinstatement or compensation may be ordered. A retrenchment ordinarily requires one month's notice or pay in lieu and retrenchment compensation of fifteen days' average pay for each completed year of service. Employees not covered as workmen may rely on their contract and civil law. Keep the termination letter, appointment letter, salary records and correspondence.",
+      "category": "Employment & Labour Laws",
+      "keywords": [
+        "wrongful termination",
+        "terminated without notice",
+        "retrenchment",
+        "industrial disputes act",
+        "reinstatement",
+        "compensation",
+        "workman"
+      ],
+      "act_name": "Industrial Disputes Act, 1947",
+      "source_url": "https://labour.gov.in/",
+      "section": "Section 25F"
+    },
+    {
+      "id": "lab-12",
+      "question": "What happens to my salary and benefits when I resign?",
+      "answer": "Your notice period and resignation process are usually governed by your appointment letter, standing orders or company policy. On the last working day, the employer should complete the full and final settlement, including unpaid salary, leave encashment, gratuity if eligible and other dues. Under Section 17 of the Code on Wages, 2019, wages due on termination must be paid within two working days. The employer can make lawful deductions, such as notice pay recoverable under the contract, but cannot arbitrarily withhold earned wages.",
+      "category": "Employment & Labour Laws",
+      "keywords": [
+        "resignation",
+        "full and final settlement",
+        "notice period",
+        "leave encashment",
+        "dues",
+        "two working days",
+        "salary"
+      ],
+      "act_name": "Code on Wages, 2019",
+      "source_url": "https://labour.gov.in/",
+      "section": "Section 17"
+    },
+    {
+      "id": "lab-13",
+      "question": "Can my employer dismiss me during maternity leave?",
+      "answer": "Section 12 of the Maternity Benefit Act, 1961 prohibits an employer from dismissing or discharging a woman during her maternity leave. If the employer does so, the woman can complain to the Inspector or the competent authority under the Act. Dismissal for misconduct is a separate issue and must follow a fair inquiry. The employer cannot use maternity leave itself as a ground for termination or reduce her service benefits because of it.",
+      "category": "Employment & Labour Laws",
+      "keywords": [
+        "maternity leave",
+        "dismissal",
+        "section 12",
+        "maternity benefit act",
+        "termination",
+        "employer",
+        "protection"
+      ],
+      "act_name": "Maternity Benefit Act, 1961",
+      "source_url": "https://labour.gov.in/",
+      "section": "Section 12"
+    },
+    {
+      "id": "lab-14",
+      "question": "Who is responsible for paying contract workers' wages?",
+      "answer": "Under Section 21 of the Contract Labour (Regulation and Abolition) Act, 1970, the contractor is primarily responsible for paying wages to contract labour. If the contractor fails to pay, the principal employer must pay the wages and can recover the amount from the contractor. The principal employer should also ensure that the contractor is licensed and that registers and records are maintained. A contract worker can complain to the labour authority if wages are not paid.",
+      "category": "Employment & Labour Laws",
+      "keywords": [
+        "contract labour",
+        "contractor",
+        "principal employer",
+        "wages",
+        "clra act",
+        "section 21",
+        "labour authority"
+      ],
+      "act_name": "Contract Labour (Regulation and Abolition) Act, 1970",
+      "source_url": "https://labour.gov.in/",
+      "section": "Section 21"
+    },
+    {
+      "id": "lab-15",
+      "question": "Do men and women have to be paid equally for the same work?",
+      "answer": "Yes. The Equal Remuneration Act, 1976 required equal pay for equal work without discrimination on grounds of sex, and the Code on Wages, 2019 continues the principle by prohibiting gender-based discrimination in wages for the same work or work of a similar nature. An employee can raise a complaint before the labour authority if paid less because of sex. The constitutional directive in Article 39(d) also requires equal pay for equal work.",
+      "category": "Employment & Labour Laws",
+      "keywords": [
+        "equal pay",
+        "equal remuneration",
+        "gender discrimination",
+        "same work",
+        "code on wages",
+        "article 39(d)",
+        "wages"
+      ],
+      "act_name": "Code on Wages, 2019 and Equal Remuneration Act, 1976",
+      "source_url": "https://labour.gov.in/",
+      "section": "Section 3, Code on Wages"
+    },
+    {
+      "id": "lab-16",
+      "question": "What are the four labour codes?",
+      "answer": "The four labour codes are the Code on Wages, 2019; the Industrial Relations Code, 2020; the Code on Social Security, 2020; and the Occupational Safety, Health and Working Conditions Code, 2020. They consolidate and replace a large number of older central labour laws. Implementation depends on the Central Government and State Governments notifying the codes and framing rules, so the applicable provisions can vary by state and establishment. Check the latest state rules before relying on a particular provision.",
+      "category": "Employment & Labour Laws",
+      "keywords": [
+        "labour codes",
+        "code on wages",
+        "industrial relations code",
+        "social security code",
+        "osh code",
+        "labour law reform",
+        "state rules"
+      ],
+      "act_name": "Applicable central and state labour laws",
+      "source_url": "https://labour.gov.in/"
+    }
+  ]
+}

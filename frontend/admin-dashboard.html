@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Administrator dashboard for the Smart Legal Advice Chatbot.">
+  <title>Admin Dashboard | Smart Legal Advice Chatbot</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d2036'/%3E%3Cpath d='M32 12v38M18 50h28M20 22h24M20 22l-8 14h16zM44 22l-8 14h16z' fill='none' stroke='%23c8a45c' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/admin-dashboard.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- ============================ SIDEBAR ============================ -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top">
+        <a class="brand" href="/" title="Open the chatbot">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 6.5v18.5"></path>
+              <path d="M8.5 26h15"></path>
+              <path d="M9.5 10.5h13"></path>
+              <path d="M9.5 10.5 5.5 18h8l-4-7.5Z"></path>
+              <path d="M22.5 10.5 18.5 18h8l-4-7.5Z"></path>
+              <circle cx="16" cy="5" r="1.6"></circle>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>Smart Legal</strong>
+            <span>Admin Console</span>
+          </span>
+        </a>
+        <button class="sidebar-close" type="button" id="sidebarClose" aria-label="Close navigation">&times;</button>
+      </div>
+
+      <nav class="side-nav" aria-label="Dashboard sections">
+        <p class="nav-label">Workspace</p>
+        <button class="nav-item active" type="button" data-section="overview">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="6" height="6" rx="1.5"></rect><rect x="11" y="3" width="6" height="6" rx="1.5"></rect><rect x="3" y="11" width="6" height="6" rx="1.5"></rect><rect x="11" y="11" width="6" height="6" rx="1.5"></rect></svg>
+          <span>Overview</span>
+        </button>
+        <button class="nav-item" type="button" data-section="history">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h12M4 10h12M4 15h8"></path><circle cx="15.5" cy="15" r="2"></circle></svg>
+          <span>Chat History</span>
+        </button>
+        <button class="nav-item" type="button" data-section="analytics">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16V9M8 16V5M12 16v-6M16 16V7"></path></svg>
+          <span>Analytics</span>
+        </button>
+        <button class="nav-item" type="button" data-section="export">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v9M6.5 8.5 10 12l3.5-3.5M4 15v1.5h12V15"></path></svg>
+          <span>Export Data</span>
+        </button>
+
+        <p class="nav-label">Account</p>
+        <button class="nav-item" type="button" data-section="settings">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="2.6"></circle><path d="M10 2.8v1.6M10 15.6v1.6M4.9 4.9l1.1 1.1M14 14l1.1 1.1M2.8 10h1.6M15.6 10h1.6M4.9 15.1 6 14M14 6l1.1-1.1"></path></svg>
+          <span>Settings</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="storage-pill" id="sidebarStorage" title="Storage backend">
+          <span class="status-dot" id="sidebarStatusDot"></span>
+          <span id="sidebarStorageText">Checking storage…</span>
+        </div>
+        <a class="side-back" href="/">&larr; View chatbot</a>
+      </div>
+    </aside>
+
+    <div class="sidebar-overlay" id="sidebarOverlay" hidden></div>
+
+    <!-- ============================ MAIN ============================ -->
+    <div class="main-wrap">
+      <header class="topbar">
+        <button class="menu-toggle" type="button" id="menuToggle" aria-label="Open navigation">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"></path></svg>
+        </button>
+        <div class="topbar-title">
+          <h1 id="pageTitle">Overview</h1>
+          <p id="pageSubtitle">A live summary of chatbot activity.</p>
+        </div>
+        <div class="topbar-actions">
+          <button class="icon-btn" type="button" id="refreshBtn" title="Refresh data" aria-label="Refresh data">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.5 9A6.5 6.5 0 1 0 15 13.6"></path><path d="M16.5 4.5V9H12"></path></svg>
+          </button>
+          <div class="admin-chip">
+            <span class="admin-avatar" id="adminAvatar">A</span>
+            <span class="admin-meta">
+              <strong id="adminName">Administrator</strong>
+              <small>Signed in</small>
+            </span>
+          </div>
+          <button class="logout-btn" type="button" id="logoutBtn">Sign out</button>
+        </div>
+      </header>
+
+      <div id="globalAlert" class="global-alert" role="alert" hidden>
+        <span class="global-alert-icon" aria-hidden="true">!</span>
+        <span id="globalAlertText"></span>
+        <button type="button" id="globalAlertClose" aria-label="Dismiss">&times;</button>
+      </div>
+
+      <main class="content">
+        <!-- ============ OVERVIEW ============ -->
+        <section class="view active" id="view-overview">
+          <div class="stat-grid">
+            <article class="stat-card">
+              <div class="stat-icon stat-icon-blue"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h12v12H4z"></path><path d="M7 8h6M7 11h6M7 14h3"></path></svg></div>
+              <div class="stat-body">
+                <p class="stat-label">Total Questions</p>
+                <p class="stat-value" id="statTotalQuestions">&mdash;</p>
+                <p class="stat-note">All stored conversations</p>
+              </div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-icon stat-icon-gold"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="7" r="2.6"></circle><path d="M2.5 16c.4-2.7 2.3-4.2 4.5-4.2s4.1 1.5 4.5 4.2"></path><path d="M13 5.2a2.4 2.4 0 0 1 0 4.6M14.5 12c1.7.5 2.8 1.9 3 4"></path></svg></div>
+              <div class="stat-body">
+                <p class="stat-label">Total Chat Sessions</p>
+                <p class="stat-value" id="statTotalSessions">&mdash;</p>
+                <p class="stat-note">Unique anonymous sessions</p>
+              </div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-icon stat-icon-green"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="14" height="12" rx="2"></rect><path d="M3 8.5h14M6.5 3v3M13.5 3v3"></path></svg></div>
+              <div class="stat-body">
+                <p class="stat-label">Today's Questions</p>
+                <p class="stat-value" id="statToday">&mdash;</p>
+                <p class="stat-note">UTC day, updated live</p>
+              </div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-icon stat-icon-purple"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6.5 10 3l7 3.5-7 3.5-7-3.5Z"></path><path d="M3 10l7 3.5 7-3.5M3 13.5 10 17l7-3.5"></path></svg></div>
+              <div class="stat-body">
+                <p class="stat-label">Total Categories</p>
+                <p class="stat-value" id="statCategories">&mdash;</p>
+                <p class="stat-note">From the knowledge base</p>
+              </div>
+            </article>
+          </div>
+
+          <article class="panel">
+            <div class="panel-head">
+              <div>
+                <h2>Recent chat activity</h2>
+                <p>The five most recently stored questions and answers.</p>
+              </div>
+              <button class="text-btn" type="button" data-goto="history">View all history &rarr;</button>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Question</th><th>Chatbot Answer</th><th>Category</th><th>Session</th><th>Date &amp; Time (UTC)</th></tr>
+                </thead>
+                <tbody id="recentActivityBody">
+                  <tr><td colspan="5" class="empty-cell">Loading recent activity…</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+
+        <!-- ============ CHAT HISTORY ============ -->
+        <section class="view" id="view-history">
+          <article class="panel">
+            <div class="panel-head">
+              <div>
+                <h2>Chat history</h2>
+                <p id="historySubtitle">All stored questions and generated answers.</p>
+              </div>
+            </div>
+
+            <form class="filters" id="historyFilters">
+              <div class="filter-field filter-search">
+                <label for="historySearch">Search</label>
+                <input type="search" id="historySearch" placeholder="Search questions or answers…" maxlength="200">
+              </div>
+              <div class="filter-field">
+                <label for="historyCategory">Category</label>
+                <select id="historyCategory"><option value="">All categories</option></select>
+              </div>
+              <div class="filter-field">
+                <label for="historyFrom">From date</label>
+                <input type="date" id="historyFrom">
+              </div>
+              <div class="filter-field">
+                <label for="historyTo">To date</label>
+                <input type="date" id="historyTo">
+              </div>
+              <div class="filter-actions">
+                <button class="primary-btn" type="submit">Apply filters</button>
+                <button class="ghost-btn" type="button" id="historyReset">Reset</button>
+              </div>
+            </form>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Question</th><th>Chatbot Answer</th><th>Session ID</th><th>Category</th><th>Date</th><th>Time (UTC)</th><th></th></tr>
+                </thead>
+                <tbody id="historyBody">
+                  <tr><td colspan="7" class="empty-cell">Loading chat history…</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="pagination" id="historyPagination" hidden>
+              <button class="page-btn" type="button" id="histPrev">Previous</button>
+              <span class="page-info" id="histPageInfo"></span>
+              <button class="page-btn" type="button" id="histNext">Next</button>
+            </div>
+          </article>
+        </section>
+
+        <!-- ============ ANALYTICS ============ -->
+        <section class="view" id="view-analytics">
+          <div class="analytics-grid">
+            <article class="panel">
+              <div class="panel-head">
+                <div>
+                  <h2>Questions by category</h2>
+                  <p>Based on the matched legal category in stored records.</p>
+                </div>
+              </div>
+              <div id="categoryChart" class="bar-chart">
+                <p class="empty-cell">Loading analytics…</p>
+              </div>
+            </article>
+
+            <article class="panel">
+              <div class="panel-head">
+                <div>
+                  <h2>Daily question activity</h2>
+                  <p>Last 14 UTC days from stored chat history.</p>
+                </div>
+              </div>
+              <div id="dailyChart" class="bar-chart">
+                <p class="empty-cell">Loading analytics…</p>
+              </div>
+            </article>
+          </div>
+
+          <article class="panel">
+            <div class="panel-head">
+              <div>
+                <h2>Most frequently asked questions</h2>
+                <p>Repeated questions computed from stored records.</p>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>#</th><th>Question</th><th>Count</th></tr></thead>
+                <tbody id="topQuestionsBody">
+                  <tr><td colspan="3" class="empty-cell">Loading analytics…</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+
+        <!-- ============ EXPORT ============ -->
+        <section class="view" id="view-export">
+          <article class="panel export-panel">
+            <div class="panel-head">
+              <div>
+                <h2>Export chat history</h2>
+                <p>Download stored questions and answers as a CSV file. Apply filters first to limit what is exported.</p>
+              </div>
+            </div>
+
+            <form class="filters" id="exportFilters">
+              <div class="filter-field filter-search">
+                <label for="exportSearch">Search</label>
+                <input type="search" id="exportSearch" placeholder="Search questions or answers…" maxlength="200">
+              </div>
+              <div class="filter-field">
+                <label for="exportCategory">Category</label>
+                <select id="exportCategory"><option value="">All categories</option></select>
+              </div>
+              <div class="filter-field">
+                <label for="exportFrom">From date</label>
+                <input type="date" id="exportFrom">
+              </div>
+              <div class="filter-field">
+                <label for="exportTo">To date</label>
+                <input type="date" id="exportTo">
+              </div>
+              <div class="filter-actions">
+                <button class="primary-btn" type="button" id="exportBtn">
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v9M6.5 8.5 10 12l3.5-3.5M4 15v1.5h12V15"></path></svg>
+                  Download CSV
+                </button>
+              </div>
+            </form>
+
+            <div class="export-note">
+              <p><strong>About the export</strong></p>
+              <ul>
+                <li>The CSV contains only anonymised question/answer records from chat history.</li>
+                <li>No administrator passwords, secret keys or database credentials are included.</li>
+                <li>At most 10,000 records are exported, newest first.</li>
+                <li>Dates are inclusive and interpreted in UTC, matching the stored timestamps.</li>
+              </ul>
+            </div>
+          </article>
+        </section>
+
+        <!-- ============ SETTINGS ============ -->
+        <section class="view" id="view-settings">
+          <div class="settings-grid">
+            <article class="panel">
+              <div class="panel-head"><div><h2>Admin account</h2><p>Information about the signed-in administrator.</p></div></div>
+              <dl class="detail-list">
+                <div><dt>Username</dt><dd id="settingsUsername">&mdash;</dd></div>
+                <div><dt>Session lifetime</dt><dd id="settingsSession">&mdash;</dd></div>
+                <div><dt>Access level</dt><dd>Administrator (full dashboard access)</dd></div>
+              </dl>
+              <p class="settings-hint">Passwords are stored as bcrypt hashes in environment configuration and are never shown here or returned by any API.</p>
+              <button class="danger-btn" type="button" id="settingsLogout">Sign out</button>
+            </article>
+
+            <article class="panel">
+              <div class="panel-head"><div><h2>Storage &amp; privacy</h2><p>How conversation data is stored.</p></div></div>
+              <dl class="detail-list">
+                <div><dt>Backend</dt><dd id="settingsStorageBackend">&mdash;</dd></div>
+                <div><dt>Database</dt><dd id="settingsStorageDb">&mdash;</dd></div>
+                <div><dt>Status</dt><dd id="settingsStorageStatus">&mdash;</dd></div>
+                <div><dt>Details</dt><dd id="settingsStorageMessage">&mdash;</dd></div>
+              </dl>
+              <p class="settings-hint">Only anonymised questions, answers and an anonymous session identifier are stored. Conversations are restricted to authenticated administrators and used solely for project monitoring and improvement.</p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- ============ DETAIL MODAL ============ -->
+  <div class="modal-backdrop" id="detailModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <h2 id="modalTitle">Conversation detail</h2>
+        <button class="modal-close" type="button" id="modalClose" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <p class="empty-cell">Loading…</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="/admin-dashboard.js"></script>
+</body>
+</html>

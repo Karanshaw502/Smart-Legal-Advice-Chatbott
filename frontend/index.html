@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Smart Legal Advice Chatbot - an AI-powered assistant that explains basic Indian laws in simple English using NLP, semantic networks and rule-based reasoning.">
+  <meta name="theme-color" content="#0d2036">
+  <title>Smart Legal Advice Chatbot | AI-Powered Indian Legal Information</title>
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d2036'/%3E%3Cpath d='M32 12v38M18 50h28M20 22h24M20 22l-8 14h16zM44 22l-8 14h16z' fill='none' stroke='%23c8a45c' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============================ HEADER ============================ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#home" data-view-link="home" aria-label="Smart Legal Advice Chatbot home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M16 6.5v18.5"></path>
+            <path d="M8.5 26h15"></path>
+            <path d="M9.5 10.5h13"></path>
+            <path d="M9.5 10.5 5.5 18h8l-4-7.5Z"></path>
+            <path d="M22.5 10.5 18.5 18h8l-4-7.5Z"></path>
+            <circle cx="16" cy="5" r="1.6"></circle>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Smart Legal</strong>
+          <span>Advice Chatbot</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <a class="nav-link is-active" href="#home" data-view-link="home">Home</a>
+        <a class="nav-link" href="#categories" data-scroll-link="categories">Categories</a>
+        <a class="nav-link" href="#how-it-works" data-scroll-link="how-it-works">How it works</a>
+        <a class="nav-link" href="#about" data-scroll-link="about">About</a>
+        <a class="nav-link" href="#chat" data-view-link="chat">Chat</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-primary btn-sm header-cta" type="button" data-view-link="chat">
+          Start Chatting
+        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav"
+          aria-label="Open navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================ HOME VIEW ============================ -->
+    <section class="view" id="homeView">
+
+      <section class="hero">
+        <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
+        <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <span class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              AI &middot; NLP &middot; Knowledge Representation
+            </span>
+            <h1>Understand your <span class="accent">legal rights</span> in plain English.</h1>
+            <p class="hero-lead">
+              An AI-powered assistant for basic Indian legal information. Ask a question the way you
+              would ask a friend &mdash; the chatbot analyses your words, finds the closest legal
+              knowledge, reasons over related concepts and explains the answer with the Act name and
+              an official government source.
+            </p>
+            <div class="hero-actions">
+              <button class="btn btn-gold" type="button" data-view-link="chat">
+                Start Chatting
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 10h12M11 5l5 5-5 5"></path>
+                </svg>
+              </button>
+              <a class="btn btn-ghost" href="#categories" data-scroll-link="categories">Explore Categories</a>
+            </div>
+            <dl class="hero-stats">
+              <div>
+                <dt>10</dt>
+                <dd>Legal categories</dd>
+              </div>
+              <div>
+                <dt>100+</dt>
+                <dd>Curated Q&amp;A records</dd>
+              </div>
+              <div>
+                <dt>0</dt>
+                <dd>Paid APIs or keys</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="mock-card">
+              <div class="mock-head">
+                <span class="mock-avatar">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M12 3v18M6 21h12M7.5 7h9M7.5 7 5 12h5L7.5 7ZM16.5 7 14 12h5l-2.5-5Z"></path>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Smart Legal Assistant</strong>
+                  <span><i class="live-dot"></i> Online &middot; general guidance</span>
+                </div>
+              </div>
+              <div class="mock-body">
+                <div class="mock-bubble mock-user">My employer has not paid my salary for two months. What can I do?
+                </div>
+                <div class="mock-bubble mock-bot">
+                  <span class="mock-label">Employment &amp; Labour Laws</span>
+                  Wages for work already done must be paid under the applicable labour law. You can
+                  first raise a written grievance, then approach the labour authority if it is not resolved.
+                </div>
+                <div class="mock-meta">
+                  <span class="mock-chip">92% match</span>
+                  <span class="mock-chip mock-chip-ghost">Official source</span>
+                </div>
+                <div class="mock-suggestions">
+                  <span>Where can I file a wage complaint?</span>
+                  <span>What is the Payment of Wages Act?</span>
+                </div>
+              </div>
+              <div class="mock-input">
+                <span>Ask a legal question&hellip;</span>
+                <span class="mock-send">
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M3 10h13M11 5l5 5-5 5"></path>
+                  </svg>
+                </span>
+              </div>
+            </div>
+            <span class="floating-tag tag-one">TF-IDF + Cosine Similarity</span>
+            <span class="floating-tag tag-two">Semantic Network</span>
+            <span class="floating-tag tag-three">Rule-Based Reasoning</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Legal categories -->
+      <section class="section section-categories" id="categories" aria-labelledby="categoriesTitle">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="section-kicker">Practice areas</span>
+              <h2 id="categoriesTitle">Legal topics the chatbot understands</h2>
+            </div>
+            <p class="section-lead">
+              Ten areas of everyday Indian law, each backed by a structured knowledge base and
+              official government sources.
+            </p>
+          </div>
+          <div class="category-grid" id="categoryGrid" aria-live="polite">
+            <!-- Rendered by JavaScript; static markup stays minimal for a clean first paint. -->
+            <p class="loading-note">Loading legal categories&hellip;</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- How it works -->
+      <section class="section section-process" id="how-it-works" aria-labelledby="processTitle">
+        <div class="container">
+          <div class="section-head section-head-center">
+            <span class="section-kicker">Inside the AI</span>
+            <h2 id="processTitle">From your words to a reasoned answer</h2>
+            <p class="section-lead">
+              This is not a keyword lookup. Each question passes through a five-stage NLP and
+              reasoning pipeline before an answer is produced.
+            </p>
+          </div>
+
+          <ol class="process-grid">
+            <li class="process-card">
+              <span class="process-num">01</span>
+              <h3>Understand</h3>
+              <p>Lowercase, clean punctuation, tokenize, remove English stopwords and lemmatize with NLTK.</p>
+              <div class="process-tags"><span>NLTK</span><span>Lemmatization</span></div>
+            </li>
+            <li class="process-card">
+              <span class="process-num">02</span>
+              <h3>Analyse</h3>
+              <p>Extract legal keywords, expand spelling variants and detect the intent behind the question.</p>
+              <div class="process-tags"><span>Keyword Extraction</span><span>Intent</span></div>
+            </li>
+            <li class="process-card">
+              <span class="process-num">03</span>
+              <h3>Retrieve</h3>
+              <p>Vectorize the query with TF-IDF and rank every knowledge-base question using cosine similarity.</p>
+              <div class="process-tags"><span>TF-IDF</span><span>Cosine Similarity</span></div>
+            </li>
+            <li class="process-card">
+              <span class="process-num">04</span>
+              <h3>Reason</h3>
+              <p>The semantic network spreads activation to related concepts while the rule engine weighs the evidence.
+              </p>
+              <div class="process-tags"><span>Semantic Network</span><span>Rules</span></div>
+            </li>
+            <li class="process-card">
+              <span class="process-num">05</span>
+              <h3>Answer</h3>
+              <p>Return the best-supported answer with category, Act name, official source and a confidence score.</p>
+              <div class="process-tags"><span>Explainable output</span><span>Disclaimer</span></div>
+            </li>
+          </ol>
+
+          <div class="process-note">
+            <strong>Why the hybrid approach matters:</strong> TF-IDF finds what is textually similar,
+            the semantic network understands what is conceptually related, and the reasoning engine
+            decides which answer is actually justified. A low-confidence query receives a polite
+            fallback instead of an unrelated law.
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="section section-about" id="about" aria-labelledby="aboutTitle">
+        <div class="container about-grid">
+          <div class="about-copy">
+            <span class="section-kicker">About the project</span>
+
+            <h2 id="aboutTitle">Making Legal Information Easier to Understand</h2>
+
+            <p>
+              <strong>Smart Legal Advice Chatbot</strong> is a B.Tech Computer Science
+              (Artificial Intelligence &amp; Machine Learning) project developed with
+              the aim of making Indian legal information easier to understand and
+              accessible to everyone. Its primary purpose is to help users explore
+              basic legal concepts, understand their rights, and find relevant
+              information about common legal matters.
+            </p>
+
+            <p>
+              Understanding legal language can be challenging for someone without a
+              legal background. This platform addresses that challenge through an
+              interactive chatbot that allows users to ask questions about Indian law
+              and receive simple, informative responses.
+            </p>
+
+            <p>
+              The system combines natural language processing, information retrieval,
+              semantic relationships, and rule-based reasoning to identify relevant
+              legal information from its curated knowledge base.
+            </p>
+
+
+            <ul class="about-points">
+              <li><span aria-hidden="true">&#10003;</span> Covers multiple areas of Indian law, including criminal law,
+                cybercrime and consumer rights.
+                advice
+              </li>
+              <li><span aria-hidden="true">&#10003;</span> Provides informative responses with relevant Act names and
+                legal references..
+              </li>
+              <li><span aria-hidden="true">&#10003;</span> Designed for legal awareness and educational purposes</li>
+            </ul>
+          </div>
+
+          <aside class="about-card" aria-label="Project snapshot">
+            <h3>WHY CHOOSE US</h3>
+            <dl class="snapshot-list">
+              <div>
+                <dt>Our Focus</dt>
+                <dd>Legal Awareness</dd>
+              </div>
+
+              <div>
+                <dt>Who Can Use It</dt>
+                <dd>Everyone</dd>
+              </div>
+
+              <div>
+                <dt>Legal Coverage</dt>
+                <dd>Indian Laws</dd>
+              </div>
+
+              <div>
+                <dt>Information</dt>
+                <dd>Easy-to-Understand Guidance</dd>
+              </div>
+
+              <div>
+                <dt>Trusted References</dt>
+                <dd>Official Government Sources</dd>
+              </div>
+
+              <div>
+                <dt>Our Approach</dt>
+                <dd>Simple & Accessible</dd>
+              </div>
+
+              <div>
+                <dt>Our Purpose</dt>
+                <dd>Making Law Easier for Everyone</dd>
+              </div>
+            </dl>
+            <div class="snapshot-source">
+              <span>Official sources include</span>
+              <p>India Code, Legislative Department, Consumer Helpline, Cyber Crime Portal and RTI Online.</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </section>
+
+    <!-- ============================ CHAT VIEW ============================ -->
+    <section class="view chat-view" id="chatView" hidden>
+      <div class="container chat-shell">
+
+        <aside class="chat-sidebar" aria-label="Chat tools">
+          <div class="sidebar-card sidebar-status">
+            <span class="status-line">
+              <i class="status-dot is-unknown" id="statusDot" aria-hidden="true"></i>
+              <span id="serverStatus">Checking backend&hellip;</span>
+            </span>
+            <button class="btn btn-outline btn-xs" type="button" id="retryBtn">Retry connection</button>
+          </div>
+
+          <div class="sidebar-card">
+            <h2 class="sidebar-title">Practice areas</h2>
+            <ul class="sidebar-categories" id="sidebarCategories">
+              <li class="sidebar-placeholder">Loading&hellip;</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h2 class="sidebar-title">Try asking</h2>
+            <div class="sidebar-suggestions" id="sidebarSuggestions">
+              <span class="sidebar-placeholder">Loading sample questions&hellip;</span>
+            </div>
+          </div>
+
+          <div class="sidebar-disclaimer">
+            <strong>Please note</strong>
+            <p>This chatbot provides general legal information for educational purposes only. It is not a lawyer and
+              does not create a lawyer&ndash;client relationship.</p>
+          </div>
+        </aside>
+
+        <div class="chat-panel">
+          <header class="chat-header">
+            <div class="chat-identity">
+              <span class="chat-avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M12 3v18M6 21h12M7.5 7h9M7.5 7 5 12h5L7.5 7ZM16.5 7 14 12h5l-2.5-5Z"></path>
+                </svg>
+              </span>
+              <div class="chat-identity-text">
+                <strong>Smart Legal Assistant</strong>
+                <span><i class="live-dot"></i> Online &middot; general legal information</span>
+              </div>
+            </div>
+            <div class="chat-header-actions">
+              <button class="btn btn-outline btn-sm" type="button" id="clearChatBtn" title="Clear this conversation">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 6h12M8 6V4h4v2M6 6l1 10h6l1-10"></path>
+                </svg>
+                <span id="clearLabel">Clear chat</span>
+              </button>
+            </div>
+          </header>
+
+          <div class="chat-context" id="chatContext" hidden>
+            <span class="context-label">Current topic</span>
+            <strong id="currentTopic"></strong>
+          </div>
+
+          <div class="offline-notice" id="offlineNotice" hidden>
+            <span>
+              The backend is not reachable. Start it with
+              <code>python backend/app.py</code> and then retry.
+            </span>
+            <button class="btn btn-outline btn-xs" type="button" id="offlineRetryBtn">Retry</button>
+          </div>
+
+          <div class="chat-messages" id="chatMessages" role="log" aria-live="polite"
+            aria-label="Conversation with the legal assistant">
+            <!-- Messages are rendered by script.js -->
+          </div>
+
+          <div class="chat-composer">
+            <div class="composer-suggestions" id="composerSuggestions" aria-label="Suggested questions"></div>
+            <form class="composer-form" id="chatForm" autocomplete="off">
+              <label class="sr-only" for="chatInput">Your legal question</label>
+              <textarea id="chatInput" name="message" rows="1" maxlength="1000"
+                placeholder="Ask a legal question in simple English&hellip;" aria-describedby="composerHint"></textarea>
+              <button class="send-btn" type="submit" id="sendBtn" aria-label="Send message" disabled>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 12h15M13 6l6 6-6 6"></path>
+                </svg>
+              </button>
+            </form>
+            <div class="composer-foot">
+              <span id="composerHint">Enter to send &middot; Shift + Enter for a new line</span>
+              <span id="charCount">0 / 1000</span>
+            </div>
+            <p class="composer-disclaimer">
+              General legal information for educational purposes only. Not professional legal advice.
+              Please consult a qualified lawyer for your specific situation.
+            </p>
+            <p class="composer-privacy" id="privacyNotice">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="9" width="12" height="8" rx="2"></rect>
+                <path d="M7 9V6a3 3 0 0 1 6 0v3"></path>
+              </svg>
+              <span><strong>Privacy:</strong> Your questions and the chatbot's answers may be stored securely and
+                reviewed by the administrator only for project monitoring and improvement. Please do not share sensitive
+                personal or legal details.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================ FOOTER ============================ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="#home" data-view-link="home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M16 6.5v18.5"></path>
+              <path d="M8.5 26h15"></path>
+              <path d="M9.5 10.5h13"></path>
+              <path d="M9.5 10.5 5.5 18h8l-4-7.5Z"></path>
+              <path d="M22.5 10.5 18.5 18h8l-4-7.5Z"></path>
+              <circle cx="16" cy="5" r="1.6"></circle>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>Smart Legal</strong>
+            <span>Advice Chatbot</span>
+          </span>
+        </a>
+        <p class="footer-disclaimer">
+          <strong>Disclaimer:</strong> This chatbot provides general legal information for educational
+          purposes only. It does not provide professional legal advice. Please consult a qualified
+          lawyer for advice regarding your specific legal situation.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Official sources</h3>
+        <ul>
+          <li><a href="https://www.indiacode.nic.in/" target="_blank" rel="noopener noreferrer">India Code</a></li>
+          <li><a href="https://legislative.gov.in/" target="_blank" rel="noopener noreferrer">Legislative Department</a>
+          </li>
+          <li><a href="https://consumerhelpline.gov.in/" target="_blank" rel="noopener noreferrer">National Consumer
+              Helpline</a></li>
+          <li><a href="https://www.cybercrime.gov.in/" target="_blank" rel="noopener noreferrer">Cyber Crime Portal</a>
+          </li>
+          <li><a href="https://rtionline.gov.in/" target="_blank" rel="noopener noreferrer">RTI Online</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Project</h3>
+        <ul>
+          <li><a href="#categories" data-scroll-link="categories">Legal categories</a></li>
+          <li><a href="#how-it-works" data-scroll-link="how-it-works">How the AI works</a></li>
+          <li><a href="#about" data-scroll-link="about">About the project</a></li>
+          <li><a href="#chat" data-view-link="chat">Open the chatbot</a></li>
+        </ul>
+
+        <div class="footer-note">
+          <p>Developed by KARAN SHAW</p>
+
+          <div class="social-links">
+            <a href="https://www.instagram.com/karan_shaw___?knvt=MW1vZjlnZjUyajczNQ==" target="_blank">
+              <i class="fab fa-instagram"></i>
+            </a>
+
+            <a href="https://www.facebook.com/share/1N2jQVY8Nk/" target="_blank">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/karan-shaw-a425743b8?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <span>&copy; <span id="year">2026</span> Smart Legal Advice Chatbot &middot; All Rights Reserved.</span>
+          
+        </div>
+      </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <noscript>
+    <div class="noscript-banner">
+      JavaScript is required to use the chatbot interface. Please enable JavaScript in your browser.
+    </div>
+  </noscript>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>

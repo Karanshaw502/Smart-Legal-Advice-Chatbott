@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Administrator sign-in for the Smart Legal Advice Chatbot.">
+  <title>Admin Sign In | Smart Legal Advice Chatbot</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d2036'/%3E%3Cpath d='M32 12v38M18 50h28M20 22h24M20 22l-8 14h16zM44 22l-8 14h16z' fill='none' stroke='%23c8a45c' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/admin-login.css">
+</head>
+<body>
+  <main class="login-shell">
+    <!-- Decorative brand panel -->
+    <section class="login-brand" aria-hidden="true">
+      <div class="brand-panel-inner">
+        <a class="brand" href="/" tabindex="-1">
+          <span class="brand-mark">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 6.5v18.5"></path>
+              <path d="M8.5 26h15"></path>
+              <path d="M9.5 10.5h13"></path>
+              <path d="M9.5 10.5 5.5 18h8l-4-7.5Z"></path>
+              <path d="M22.5 10.5 18.5 18h8l-4-7.5Z"></path>
+              <circle cx="16" cy="5" r="1.6"></circle>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>Smart Legal</strong>
+            <span>Advice Chatbot</span>
+          </span>
+        </a>
+
+        <div class="brand-message">
+          <p class="eyebrow">Administration</p>
+          <h1>Oversee your<br>legal information<br>assistant.</h1>
+          <p class="brand-copy">
+            Review anonymised conversations, monitor activity and export
+            chat history &mdash; all from one secure dashboard.
+          </p>
+        </div>
+
+        <ul class="brand-points">
+          <li><span class="point-dot"></span> Session-based access control</li>
+          <li><span class="point-dot"></span> Chat history &amp; analytics</li>
+          <li><span class="point-dot"></span> CSV export with active filters</li>
+        </ul>
+
+        <p class="brand-foot">B.Tech CSE (AI &amp; ML) academic project &middot; Educational use only</p>
+      </div>
+    </section>
+
+    <!-- Sign-in form panel -->
+    <section class="login-panel">
+      <div class="login-card">
+        <div class="login-card-head">
+          <span class="shield-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3 5 6v5.5c0 4.2 2.9 7.7 7 9.5 4.1-1.8 7-5.3 7-9.5V6l-7-3Z"></path>
+              <path d="m9.5 12 1.8 1.8 3.4-3.6"></path>
+            </svg>
+          </span>
+          <h2>Welcome back</h2>
+          <p>Sign in with your administrator credentials to continue.</p>
+        </div>
+
+        <div class="alert" id="formAlert" role="alert" hidden>
+          <span class="alert-icon" aria-hidden="true">!</span>
+          <span id="alertText"></span>
+        </div>
+
+        <form id="loginForm" novalidate autocomplete="on">
+          <div class="field">
+            <label for="username">Username</label>
+            <div class="input-wrap">
+              <svg class="field-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="10" cy="7" r="3.2"></circle>
+                <path d="M4.2 16.5c.5-3 2.8-4.7 5.8-4.7s5.3 1.7 5.8 4.7"></path>
+              </svg>
+              <input type="text" id="username" name="username" placeholder="Enter your username"
+                     autocomplete="username" spellcheck="false" maxlength="256" required
+                     aria-describedby="usernameError">
+            </div>
+            <p class="field-error" id="usernameError" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <div class="input-wrap">
+              <svg class="field-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="9" width="12" height="8" rx="2"></rect>
+                <path d="M7 9V6a3 3 0 0 1 6 0v3"></path>
+              </svg>
+              <input type="password" id="password" name="password" placeholder="Enter your password"
+                     autocomplete="current-password" maxlength="256" required
+                     aria-describedby="passwordError">
+              <button class="toggle-password" type="button" id="togglePassword"
+                      aria-label="Show password" aria-pressed="false" title="Show password">
+                <svg class="eye-open" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M2.5 10s2.8-4.8 7.5-4.8S17.5 10 17.5 10 14.7 14.8 10 14.8 2.5 10 2.5 10Z"></path>
+                  <circle cx="10" cy="10" r="2.3"></circle>
+                </svg>
+                <svg class="eye-closed" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+                  <path d="M4 4l12 12"></path>
+                  <path d="M8.1 5.6A7.6 7.6 0 0 1 10 5.2c4.7 0 7.5 4.8 7.5 4.8a12 12 0 0 1-2.3 2.9M6.2 6.7A12 12 0 0 0 2.5 10s2.8 4.8 7.5 4.8a7.5 7.5 0 0 0 2-.3"></path>
+                </svg>
+              </button>
+            </div>
+            <p class="field-error" id="passwordError" aria-live="polite"></p>
+          </div>
+
+          <button class="submit-btn" type="submit" id="loginBtn">
+            <span class="btn-label">Sign in securely</span>
+            <span class="spinner" aria-hidden="true" hidden></span>
+          </button>
+        </form>
+
+        <p class="login-hint">
+          Authorised administrators only. All sign-in attempts are recorded for
+          security auditing.
+        </p>
+
+        <a class="back-link" href="/">&larr; Back to the chatbot</a>
+      </div>
+
+      <p class="login-footer">&copy; <span id="year">2026</span> Smart Legal Advice Chatbot &middot; General legal information, not professional legal advice.</p>
+    </section>
+  </main>
+
+  <script src="/admin-login.js"></script>
+</body>
+</html>
