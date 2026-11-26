@@ -13,15 +13,7 @@
   // When the page is opened directly (file://) or served by a static
   // server, the Flask API lives on port 5000. When Flask itself serves
   // the frontend, same-origin requests are used.
-  var API_BASE = (function () {
-    var protocol = window.location.protocol;
-    var host = window.location.hostname || "127.0.0.1";
-    var port = window.location.port;
-    if (protocol === "file:") return "http://127.0.0.1:5000";
-    if (port === "5000" || (port === "" && protocol === "http:" && host === "127.0.0.1")) return "";
-    return "http://" + host + ":5000";
-  })();
-
+  var API_BASE = "";
   var MAX_INPUT = 1000;
   var MAX_STORED_MESSAGES = 80;
   var STORAGE_SESSION = "slac_session_v1";
